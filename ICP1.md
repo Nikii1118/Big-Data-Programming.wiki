@@ -29,5 +29,5 @@ You are required to follow the steps below to complete your ICP today
 •Finally display the data using hue
 
 
-
-> 
+Solution-1:
+Screenshot of all the steps:
