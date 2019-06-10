@@ -44,7 +44,7 @@ The commands used on cloudera to open Intellij
 
 **INPUT:**
 
-![Capture4](https://user-images.githubusercontent.com/47010164/59005665-14a28800-87e4-11e9-9630-fab4b9e5d115.PNG)
+![Capture5](https://user-images.githubusercontent.com/47010164/59005673-1bc99600-87e4-11e9-8139-c9f8cb83ddb0.PNG)
 
 **LOGIC:**
 
@@ -52,7 +52,9 @@ The commands used on cloudera to open Intellij
 
 **OUTPUT:**
 
-![Capture5](https://user-images.githubusercontent.com/47010164/59005673-1bc99600-87e4-11e9-8139-c9f8cb83ddb0.PNG)
+![Capture4](https://user-images.githubusercontent.com/47010164/59005665-14a28800-87e4-11e9-9630-fab4b9e5d115.PNG)
+
+
 
 
 > **CONFIGURATIONS**
