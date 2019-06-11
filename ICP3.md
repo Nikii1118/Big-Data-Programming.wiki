@@ -23,6 +23,7 @@ Suppose we have a i x j matrix M, whose element in row i and column j will be de
 ![image](https://user-images.githubusercontent.com/47010164/59240881-1943b380-8bcb-11e9-85ac-547a8e983926.png)
 
 and a j x k matrix N whose element in row j and column k is donated ![image](https://user-images.githubusercontent.com/47010164/59240799-e26d9d80-8bca-11e9-9570-b707dac8287b.png)by then the product P = MN will be i x k matrix P whose element in row i and column k will be donated by ![image](https://user-images.githubusercontent.com/47010164/59240883-2365b200-8bcb-11e9-9da3-8e90d307cfa0.png)
-, where =![image](https://user-images.githubusercontent.com/47010164/59240900-2d87b080-8bcb-11e9-8707-021881058be8.png).
+, where ![image](https://user-images.githubusercontent.com/47010164/59241057-be5e8c00-8bcb-11e9-86fc-0afcfddf6e4c.png)
+ =![image](https://user-images.githubusercontent.com/47010164/59240900-2d87b080-8bcb-11e9-8707-021881058be8.png).
 
 Create a Map-Reduce Program to perform the task of matrix multiplication.
