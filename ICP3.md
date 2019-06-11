@@ -33,7 +33,14 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 ### Input
 ![Capture17](https://user-images.githubusercontent.com/47010164/59241237-7e4bd900-8bcc-11e9-9413-3472227b0002.PNG)
 
+## Logic
+**Map and Reduce Functions**
 
+
+![Capture18](https://user-images.githubusercontent.com/47010164/59241454-4db86f00-8bcd-11e9-85d7-2e763b0ef280.PNG)
+![Capture19](https://user-images.githubusercontent.com/47010164/59241456-4f823280-8bcd-11e9-9e8e-91a07ab511cb.PNG)
 
 ### Output
 ![capture16](https://user-images.githubusercontent.com/47010164/59241323-cb2faf80-8bcc-11e9-9f94-9692446a0450.PNG)
+
+
