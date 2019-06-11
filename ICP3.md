@@ -31,4 +31,8 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 > **Solution:**
 > ***
 ### Input
+![Capture17](https://user-images.githubusercontent.com/47010164/59241237-7e4bd900-8bcc-11e9-9413-3472227b0002.PNG)
 
+
+
+### Output
