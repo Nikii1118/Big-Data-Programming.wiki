@@ -45,4 +45,14 @@ Create a Map-Reduce Program to perform the task of matrix multiplication.
 ### Output
 ![capture16](https://user-images.githubusercontent.com/47010164/59241323-cb2faf80-8bcc-11e9-9f94-9692446a0450.PNG)
 
+> **Conclusion**
+
+> ***
+Learned Matrix multiplication and advanced concepts of hadoop
+
+> **References**
+
+> ***
+Big Data Programming Lesson 3 plan
+
 
