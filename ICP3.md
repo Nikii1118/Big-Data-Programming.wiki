@@ -1,4 +1,4 @@
-> **Author**
+>**Author**
 
 > ***
 Nikita Goyal Class Id-9
@@ -15,7 +15,9 @@ In this class, we study some advanced concepts of the Map reduce programming lik
 2) Intellij
 3) Oracle Vmware
 
-Questions:
+> **Questions:**
+
+> ***
 
 ![image](https://user-images.githubusercontent.com/47010164/59240719-99b5e480-8bca-11e9-9c32-75cb4a01e353.png)
 
