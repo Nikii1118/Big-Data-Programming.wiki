@@ -27,3 +27,8 @@ and a j x k matrix N whose element in row j and column k is donated ![image](htt
  =![image](https://user-images.githubusercontent.com/47010164/59240900-2d87b080-8bcb-11e9-8707-021881058be8.png).
 
 Create a Map-Reduce Program to perform the task of matrix multiplication.
+
+> **Solution:**
+> ***
+### Input
+
