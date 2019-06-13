@@ -44,20 +44,51 @@ SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT limit 10;
 
 Hint: (vol_IN-vol_OUT)>500
 
+![hive5](https://user-images.githubusercontent.com/47010164/59402432-df59e500-8d63-11e9-8b90-06159565cd52.PNG)
+
+> **Use Case-2**
+
+> ***
+
+**Creating Table Olympics**
+create table olympic (athelete STRING,age INT,country STRING,year STRING,closing STRING,sport STRING,gold INT,silver INT,bronze INT,total INT) row format delimited fields terminated by ‘\t’ stored as textfile;
+
 ![hive6](https://user-images.githubusercontent.com/47010164/59400442-0b259c80-8d5d-11e9-997b-2b2c80c871c9.PNG)
 
+**Q1) Using the dataset list the total number of medals won by each country in swimming.**
+
+select country,SUM(total) from olympic where sport = “Swimming” GROUP BY country;
 
 ![hive7](https://user-images.githubusercontent.com/47010164/59400443-0e208d00-8d5d-11e9-9a4d-fcb5d9621769.PNG)
-
-
 ![hive8](https://user-images.githubusercontent.com/47010164/59400448-14166e00-8d5d-11e9-9f09-157d3f4bde55.PNG)
+
+**Q2)Display real life number of medals India won year wise.**
+
+select year,SUM(total) from olympic where country = “India” GROUP BY year
+
+
 ![hive9](https://user-images.githubusercontent.com/47010164/59400455-18428b80-8d5d-11e9-9dae-31d4e9ebb8c8.PNG)
+
+**Q3)Find the total number of medals each country won display the name along with total medals.**
+
+select country,SUM(total) from olympic GROUP BY country;
+
 ![hive10](https://user-images.githubusercontent.com/47010164/59400461-1e386c80-8d5d-11e9-9dc6-2e1b1c00b11c.PNG)
+
 ![hive11](https://user-images.githubusercontent.com/47010164/59400480-298b9800-8d5d-11e9-9d0c-39ba3a1a887a.PNG)
 ![hive12](https://user-images.githubusercontent.com/47010164/59400487-31e3d300-8d5d-11e9-82bc-f4e356992a72.PNG)
+
+**Q4)Find the real life number of gold medals each country won.**
+
+select country,SUM(gold) from olympic GROUP BY country;
+
+
 ![hive13](https://user-images.githubusercontent.com/47010164/59400517-4758fd00-8d5d-11e9-8229-089082a8e2c9.PNG)
 ![hive14](https://user-images.githubusercontent.com/47010164/59400534-53dd5580-8d5d-11e9-857e-daf2670f313b.PNG)
 ![hive15](https://user-images.githubusercontent.com/47010164/59400541-58a20980-8d5d-11e9-9462-3b1c51098e50.PNG)
+
+**Q5) Which country got medals for Shooting, year wise classification?**
+
 ![hive16](https://user-images.githubusercontent.com/47010164/59400546-5d66bd80-8d5d-11e9-874d-bc1409ffc884.PNG)
 ![hive17](https://user-images.githubusercontent.com/47010164/59400552-6192db00-8d5d-11e9-8679-95e99c5f0a38.PNG)
 ![join](https://user-images.githubusercontent.com/47010164/59400557-66578f00-8d5d-11e9-95b0-f886d5eee6f6.PNG)
@@ -80,3 +111,4 @@ Bonus:
 > **Conclusion**
 > ***
 
+> 
