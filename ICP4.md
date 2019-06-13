@@ -106,9 +106,14 @@ select country,SUM(gold) from olympic GROUP BY country;
 > Bonus:
 > ***
 
-
-
 1.Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
+
+Create table petrol1 row format delimited fields terminated by '|' as select distribution_id,distribution_name from petrol;
+
+Create table petrol2 row format delimited fields terminated by '|' as select distribution_id, amt_IN,amy_OUT from petrol;
+
+Join Operation:
+
 ![join](https://user-images.githubusercontent.com/47010164/59400557-66578f00-8d5d-11e9-95b0-f886d5eee6f6.PNG)
 
 
