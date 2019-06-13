@@ -39,7 +39,14 @@ SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT desc limit 10;
 
 SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT limit 10;
 ![hive4](https://user-images.githubusercontent.com/47010164/59400438-052fbb80-8d5d-11e9-8237-d59aa6add40f.PNG)
+
+**Q4)List all distributors who have this difference, along with the year and the difference which they have in that year.**
+
+Hint: (vol_IN-vol_OUT)>500
+
 ![hive6](https://user-images.githubusercontent.com/47010164/59400442-0b259c80-8d5d-11e9-997b-2b2c80c871c9.PNG)
+
+
 ![hive7](https://user-images.githubusercontent.com/47010164/59400443-0e208d00-8d5d-11e9-9a4d-fcb5d9621769.PNG)
 ![hive8](https://user-images.githubusercontent.com/47010164/59400448-14166e00-8d5d-11e9-9f09-157d3f4bde55.PNG)
 ![hive9](https://user-images.githubusercontent.com/47010164/59400455-18428b80-8d5d-11e9-9dae-31d4e9ebb8c8.PNG)
