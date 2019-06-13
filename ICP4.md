@@ -20,8 +20,13 @@ Nikita Goyal Class Id-9
 Solution: 
 
 **Starting Hive terminal**
+
 ![hive1](https://user-images.githubusercontent.com/47010164/59400424-fba65380-8d5c-11e9-8f8f-2eab188fcb97.PNG)
+
+
+
 ![hive2](https://user-images.githubusercontent.com/47010164/59400427-fd701700-8d5c-11e9-89e7-f12b8b8e0033.PNG)
+
 
 ![hive3](https://user-images.githubusercontent.com/47010164/59400433-006b0780-8d5d-11e9-852c-6c557c3c9c05.PNG)
 ![hive4](https://user-images.githubusercontent.com/47010164/59400438-052fbb80-8d5d-11e9-8237-d59aa6add40f.PNG)
