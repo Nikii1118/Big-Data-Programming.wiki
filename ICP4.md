@@ -10,8 +10,9 @@ In this class, we learnt about HiveQL commands, Architecture etc. We worked upon
 > ***
 We used two datasets:
 
-1) Petrol.txt
-2) Olympic.csv
+1) Petrol.txt: https://drive.google.com/open?id=0B1QaXx7tpw3SMTBqLUQwX0lOWnM
+2) Olympic.csv: 
+https://drive.google.com/file/d/0B1QaXx7tpw3SaEE3bEFTQTMzNzg/view?usp=sharing
 
 
 
@@ -117,3 +118,17 @@ select country,SUM(gold) from olympic GROUP BY country;
 > **Conclusion**
 > ***
 Implemented HiveQL commands.
+
+> **References**
+> ***
+[1] Hadoop 2009:
+http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
+
+[2] Facebook Data Team:
+http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation
+
+[3] Cloudera:
+http://www.cloudera.com/videos/introduction_to_hive
+
+https://acadgild.com/blog/hive-real-life-use-cases
+
