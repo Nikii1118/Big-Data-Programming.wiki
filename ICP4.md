@@ -56,7 +56,7 @@ Hint: (vol_IN-vol_OUT)>500
 
 ![hive5](https://user-images.githubusercontent.com/47010164/59402432-df59e500-8d63-11e9-8b90-06159565cd52.PNG)
 
-> **Use Case-2**
+> **Use Case-2 for Olympic Data**
 
 > ***
 
