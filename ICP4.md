@@ -23,12 +23,21 @@ Solution:
 
 ![hive1](https://user-images.githubusercontent.com/47010164/59400424-fba65380-8d5c-11e9-8f8f-2eab188fcb97.PNG)
 
+**Q1)In real life what is the total amount of petrol in volume sold by every distributor?**
 
+SELECT distributer_name,SUM(vol_OUT) FROM petrol GROUP BY distributer_name;
 
 ![hive2](https://user-images.githubusercontent.com/47010164/59400427-fd701700-8d5c-11e9-89e7-f12b8b8e0033.PNG)
 
+**Q2)Which are the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually?**
+
+SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT desc limit 10;
 
 ![hive3](https://user-images.githubusercontent.com/47010164/59400433-006b0780-8d5d-11e9-852c-6c557c3c9c05.PNG)
+
+**Q3)Find real life 10 distributor name who sold petrol in the least amount.**
+
+SELECT distributer_id,vol_OUT FROM petrol order by vol_OUT limit 10;
 ![hive4](https://user-images.githubusercontent.com/47010164/59400438-052fbb80-8d5d-11e9-8237-d59aa6add40f.PNG)
 ![hive6](https://user-images.githubusercontent.com/47010164/59400442-0b259c80-8d5d-11e9-997b-2b2c80c871c9.PNG)
 ![hive7](https://user-images.githubusercontent.com/47010164/59400443-0e208d00-8d5d-11e9-9a4d-fcb5d9621769.PNG)
