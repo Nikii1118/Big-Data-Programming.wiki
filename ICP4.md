@@ -4,6 +4,15 @@ Nikita Goyal Class Id-9
 
 > **Introduction**
 > ***
+In this class, we learnt about HiveQL commands, Architecture etc. We worked upon two datasets and implemented DDL,DML commands.
+
+> **Datasets:**
+> ***
+We used two datasets:
+
+1) Petrol.txt
+2) Olympic.csv
+
 
 
 > **Features**
@@ -51,6 +60,7 @@ Hint: (vol_IN-vol_OUT)>500
 > ***
 
 **Creating Table Olympics**
+
 create table olympic (athelete STRING,age INT,country STRING,year STRING,closing STRING,sport STRING,gold INT,silver INT,bronze INT,total INT) row format delimited fields terminated by ‘\t’ stored as textfile;
 
 ![hive6](https://user-images.githubusercontent.com/47010164/59400442-0b259c80-8d5d-11e9-997b-2b2c80c871c9.PNG)
@@ -91,24 +101,19 @@ select country,SUM(gold) from olympic GROUP BY country;
 
 ![hive16](https://user-images.githubusercontent.com/47010164/59400546-5d66bd80-8d5d-11e9-874d-bc1409ffc884.PNG)
 ![hive17](https://user-images.githubusercontent.com/47010164/59400552-6192db00-8d5d-11e9-8679-95e99c5f0a38.PNG)
+
+> Bonus:
+> ***
+
+
+
+1.Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
 ![join](https://user-images.githubusercontent.com/47010164/59400557-66578f00-8d5d-11e9-95b0-f886d5eee6f6.PNG)
 
 
-2.Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
-
-Bonus:
-
-1.Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
-
-2.Use where clause as condition in both Data
-
 > **Limitation**
-
-
-> ***
-
+1) It was difficult to figure out how to split the data into two tables. We thought its partition. Later on we realized it we can use simple command to split the data. This thing took a lot of time.
 
 > **Conclusion**
 > ***
-
-> 
+Implemented HiveQL commands.
