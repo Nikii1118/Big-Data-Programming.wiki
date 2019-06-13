@@ -43,6 +43,14 @@ Solution:
 2.Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
 
 Bonus:
+
 1.Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
+
 2.Use where clause as condition in both Data
+
+> **Limitation**
+
+
+> ***
+
 
