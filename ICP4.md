@@ -16,7 +16,28 @@ Nikita Goyal Class Id-9
 > ***
 
 1.Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
+
 Solution: 
+
+**Starting Hive terminal**
+![hive1](https://user-images.githubusercontent.com/47010164/59400424-fba65380-8d5c-11e9-8f8f-2eab188fcb97.PNG)
+![hive2](https://user-images.githubusercontent.com/47010164/59400427-fd701700-8d5c-11e9-89e7-f12b8b8e0033.PNG)
+
+![hive3](https://user-images.githubusercontent.com/47010164/59400433-006b0780-8d5d-11e9-852c-6c557c3c9c05.PNG)
+![hive4](https://user-images.githubusercontent.com/47010164/59400438-052fbb80-8d5d-11e9-8237-d59aa6add40f.PNG)
+![hive6](https://user-images.githubusercontent.com/47010164/59400442-0b259c80-8d5d-11e9-997b-2b2c80c871c9.PNG)
+![hive7](https://user-images.githubusercontent.com/47010164/59400443-0e208d00-8d5d-11e9-9a4d-fcb5d9621769.PNG)
+![hive8](https://user-images.githubusercontent.com/47010164/59400448-14166e00-8d5d-11e9-9f09-157d3f4bde55.PNG)
+![hive9](https://user-images.githubusercontent.com/47010164/59400455-18428b80-8d5d-11e9-9dae-31d4e9ebb8c8.PNG)
+![hive10](https://user-images.githubusercontent.com/47010164/59400461-1e386c80-8d5d-11e9-9dc6-2e1b1c00b11c.PNG)
+![hive11](https://user-images.githubusercontent.com/47010164/59400480-298b9800-8d5d-11e9-9d0c-39ba3a1a887a.PNG)
+![hive12](https://user-images.githubusercontent.com/47010164/59400487-31e3d300-8d5d-11e9-82bc-f4e356992a72.PNG)
+![hive13](https://user-images.githubusercontent.com/47010164/59400517-4758fd00-8d5d-11e9-8229-089082a8e2c9.PNG)
+![hive14](https://user-images.githubusercontent.com/47010164/59400534-53dd5580-8d5d-11e9-857e-daf2670f313b.PNG)
+![hive15](https://user-images.githubusercontent.com/47010164/59400541-58a20980-8d5d-11e9-9462-3b1c51098e50.PNG)
+![hive16](https://user-images.githubusercontent.com/47010164/59400546-5d66bd80-8d5d-11e9-874d-bc1409ffc884.PNG)
+![hive17](https://user-images.githubusercontent.com/47010164/59400552-6192db00-8d5d-11e9-8679-95e99c5f0a38.PNG)
+![join](https://user-images.githubusercontent.com/47010164/59400557-66578f00-8d5d-11e9-95b0-f886d5eee6f6.PNG)
 
 
 2.Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
