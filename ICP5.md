@@ -15,4 +15,11 @@ We learnt about how to import and export from hive to mysql, from hadoop to sql 
 4) Hadoop
 
 
+> **Questions**
+
+> ***
+Q1) Use Sqoop to import and export mySQL Tables to HDFS.
+Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+Q3)Perform three queries from databases
+
 
