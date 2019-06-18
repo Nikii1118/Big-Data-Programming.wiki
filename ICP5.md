@@ -46,17 +46,23 @@ Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables
 ![sqoop12](https://user-images.githubusercontent.com/47010164/59652498-8fa85e80-9153-11e9-9d93-0d38bf32cef0.PNG)
 ### Displaying the exported data in mySQL
 ![sqoop13](https://user-images.githubusercontent.com/47010164/59652505-96cf6c80-9153-11e9-9549-81f569c210db.PNG)
+
+
+**Q3)Perform three queries from databases**
+### Dataset used: Dividends.csv
 ![sqoop14](https://user-images.githubusercontent.com/47010164/59652507-9931c680-9153-11e9-88b6-9010f2637449.PNG)
 ![sqoop15](https://user-images.githubusercontent.com/47010164/59652510-9c2cb700-9153-11e9-8e86-b040d103777b.PNG)
+### Export the data from hive to mySQL
 ![sqoop16](https://user-images.githubusercontent.com/47010164/59652513-9f27a780-9153-11e9-9082-e0dff7ec7094.PNG)
 ![sqoop17](https://user-images.githubusercontent.com/47010164/59652515-a2229800-9153-11e9-90f4-3259990bfe37.PNG)
-![sqoop18](https://user-images.githubusercontent.com/47010164/59652516-a484f200-9153-11e9-83cd-d6c4efc43452.PNG)
+
 ![sqoop19](https://user-images.githubusercontent.com/47010164/59652517-a6e74c00-9153-11e9-81ec-62bd3b80e8ef.PNG)
+**Statistics**
+![sqoop18](https://user-images.githubusercontent.com/47010164/59652516-a484f200-9153-11e9-83cd-d6c4efc43452.PNG)
 
 
 
 
-Q3)Perform three queries from databases
 
 > **Limitations**
 > ***
