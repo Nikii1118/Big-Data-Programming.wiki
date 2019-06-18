@@ -36,14 +36,15 @@ Ans:
 
 
 Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
-
+### Loading the table-schema.hql
 ![sqoop10](https://user-images.githubusercontent.com/47010164/59652490-81f2d900-9153-11e9-85fb-a10fd6b65f13.PNG)
-
-
-
-
+## create table emp and load text file
+![sqoop8 1](https://user-images.githubusercontent.com/47010164/59652871-33ded500-9155-11e9-9207-5e6413092cf5.PNG)
+![sqoop8 2](https://user-images.githubusercontent.com/47010164/59652873-35a89880-9155-11e9-8328-e07a69cfac2e.PNG)
+## Exporting data from hive to mySQL
 ![sqoop11](https://user-images.githubusercontent.com/47010164/59652494-8ae3aa80-9153-11e9-8087-7bded64d2bb4.PNG)
 ![sqoop12](https://user-images.githubusercontent.com/47010164/59652498-8fa85e80-9153-11e9-9d93-0d38bf32cef0.PNG)
+### Displaying the exported data in mySQL
 ![sqoop13](https://user-images.githubusercontent.com/47010164/59652505-96cf6c80-9153-11e9-9549-81f569c210db.PNG)
 ![sqoop14](https://user-images.githubusercontent.com/47010164/59652507-9931c680-9153-11e9-88b6-9010f2637449.PNG)
 ![sqoop15](https://user-images.githubusercontent.com/47010164/59652510-9c2cb700-9153-11e9-8e86-b040d103777b.PNG)
