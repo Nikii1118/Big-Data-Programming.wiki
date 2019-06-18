@@ -55,12 +55,17 @@ Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables
 ### Export the data from hive to mySQL
 ![sqoop16](https://user-images.githubusercontent.com/47010164/59652513-9f27a780-9153-11e9-9082-e0dff7ec7094.PNG)
 ![sqoop17](https://user-images.githubusercontent.com/47010164/59652515-a2229800-9153-11e9-90f4-3259990bfe37.PNG)
-
-![sqoop19](https://user-images.githubusercontent.com/47010164/59652517-a6e74c00-9153-11e9-81ec-62bd3b80e8ef.PNG)
-** 1) Statistics**
-   **2) Word Count**
-   **3) Identifying pattern**
 ![sqoop18](https://user-images.githubusercontent.com/47010164/59652516-a484f200-9153-11e9-83cd-d6c4efc43452.PNG)
+![sqoop19](https://user-images.githubusercontent.com/47010164/59652517-a6e74c00-9153-11e9-81ec-62bd3b80e8ef.PNG)
+
+**1) Statistics**
+
+**2) Word Count**
+
+**3) Identifying pattern**
+
+
+
 ![sqoop20](https://user-images.githubusercontent.com/47010164/59654271-16146e80-915b-11e9-8dff-c9e2b0548327.PNG)
 ![sqoop21](https://user-images.githubusercontent.com/47010164/59654258-05fc8f00-915b-11e9-8c2b-6f6a9c8914bd.PNG)
 ![sqoop22](https://user-images.githubusercontent.com/47010164/59654259-06952580-915b-11e9-91b4-6af411ae9d05.PNG)
