@@ -57,8 +57,18 @@ Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables
 ![sqoop17](https://user-images.githubusercontent.com/47010164/59652515-a2229800-9153-11e9-90f4-3259990bfe37.PNG)
 
 ![sqoop19](https://user-images.githubusercontent.com/47010164/59652517-a6e74c00-9153-11e9-81ec-62bd3b80e8ef.PNG)
-**Statistics**
+** 1) Statistics**
+   **2) Word Count**
+   **3) Identifying pattern**
 ![sqoop18](https://user-images.githubusercontent.com/47010164/59652516-a484f200-9153-11e9-83cd-d6c4efc43452.PNG)
+![sqoop20](https://user-images.githubusercontent.com/47010164/59654271-16146e80-915b-11e9-8dff-c9e2b0548327.PNG)
+![sqoop21](https://user-images.githubusercontent.com/47010164/59654258-05fc8f00-915b-11e9-8c2b-6f6a9c8914bd.PNG)
+![sqoop22](https://user-images.githubusercontent.com/47010164/59654259-06952580-915b-11e9-91b4-6af411ae9d05.PNG)
+![sqoop23](https://user-images.githubusercontent.com/47010164/59654260-072dbc00-915b-11e9-81b4-cc7c9b2b5e2a.PNG)
+![sqoop24](https://user-images.githubusercontent.com/47010164/59654263-0ac14300-915b-11e9-8b50-edde72db1fb8.PNG)
+![sqoop25](https://user-images.githubusercontent.com/47010164/59654265-0c8b0680-915b-11e9-85fd-0c5001d62f3d.PNG)
+![sqoop26](https://user-images.githubusercontent.com/47010164/59654267-0f85f700-915b-11e9-96b0-f4a6c1e66e4d.PNG)
+![sqoop27](https://user-images.githubusercontent.com/47010164/59654269-1280e780-915b-11e9-94a3-a3bd5d353b78.PNG)
 
 
 
