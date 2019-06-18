@@ -64,7 +64,7 @@ Q2)Create Hive Tables through HQL Script , Use Sqoop to import and export tables
 
 **3) Identifying pattern**
 
-
+I analyzed the data by performing agggregation,order by,distinct,min ,max ,count. 
 
 ![sqoop20](https://user-images.githubusercontent.com/47010164/59654271-16146e80-915b-11e9-8dff-c9e2b0548327.PNG)
 ![sqoop21](https://user-images.githubusercontent.com/47010164/59654258-05fc8f00-915b-11e9-8c2b-6f6a9c8914bd.PNG)
