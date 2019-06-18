@@ -1,1 +1,9 @@
-ICP5
+> **Authors**
+> ***
+Nikita Goyal Class Id-9
+
+> **Introduction**
+
+> ***
+We learnt about how to import and export from hive to mysql, from hadoop to sql and vice-versa through sqoop.
+
