@@ -86,7 +86,7 @@ I analyzed the data by performing agggregation,order by,distinct,min ,max ,count
 
 > **Conclusion**
 > ***
-Learnt how we can import and export different types of data through sqoop.
+**Learnt how we can import and export different types of data through sqoop.**
 
 > **References**
 > ***
