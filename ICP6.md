@@ -13,3 +13,12 @@ We learnt about how to use Apache solr and Apache lucene. How to do the configur
 > **Questions**
 
 > ***
+Q1. Film DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv
+
+ICP question: 
+Execute any 5 queries on the given dataset 
+
+Q2
+Books DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
+
+ICP question: Execute any 5 queries on the given dataset 
