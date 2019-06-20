@@ -17,6 +17,8 @@ Q1. Film DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/
 
 ICP question: 
 Execute any 5 queries on the given dataset 
+Ans:
+
 
 Q2
 Books DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
@@ -30,4 +32,9 @@ ICP question: Execute any 5 queries on the given dataset
 > **Conclusion**
 
 > ***
-Learnt about 
+Learnt about apache solr queries.
+
+> **Reference**
+> ***
+
+Lecture 6 ppt
