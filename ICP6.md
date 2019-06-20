@@ -18,10 +18,19 @@ Q1. Film DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/
 ICP question: 
 Execute any 5 queries on the given dataset 
 Ans:
+### 1) Select * from films;
 ![films1](https://user-images.githubusercontent.com/47010164/59816054-3cafe200-92e0-11e9-821c-371954f909eb.PNG)
+
+### 2) Select directed_by from films;
 ![films3](https://user-images.githubusercontent.com/47010164/59816057-3e79a580-92e0-11e9-9b13-88e55a7a46b2.PNG)
+
+3) Select * from films order by genre asc;
 ![films5](https://user-images.githubusercontent.com/47010164/59816058-41749600-92e0-11e9-88ba-e63a695f8ed7.PNG)
+
+4) Select directed_by from films where directed_by="GARY";
 ![films2](https://user-images.githubusercontent.com/47010164/59816060-45081d00-92e0-11e9-8290-cf062ab1db4e.PNG)
+
+5) Select * form films directed_by desc;
 ![film6](https://user-images.githubusercontent.com/47010164/59816119-7ed92380-92e0-11e9-9110-6c97fd40e9ab.PNG)
 
 
