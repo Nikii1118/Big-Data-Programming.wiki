@@ -18,12 +18,25 @@ Q1. Film DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/
 ICP question: 
 Execute any 5 queries on the given dataset 
 Ans:
+![films1](https://user-images.githubusercontent.com/47010164/59816054-3cafe200-92e0-11e9-821c-371954f909eb.PNG)
+![films3](https://user-images.githubusercontent.com/47010164/59816057-3e79a580-92e0-11e9-9b13-88e55a7a46b2.PNG)
+![films5](https://user-images.githubusercontent.com/47010164/59816058-41749600-92e0-11e9-88ba-e63a695f8ed7.PNG)
+![films2](https://user-images.githubusercontent.com/47010164/59816060-45081d00-92e0-11e9-8290-cf062ab1db4e.PNG)
+![film6](https://user-images.githubusercontent.com/47010164/59816119-7ed92380-92e0-11e9-9110-6c97fd40e9ab.PNG)
+
+
 
 
 Q2
 Books DatasetDataset: https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
 
 ICP question: Execute any 5 queries on the given dataset 
+
+![Books-1](https://user-images.githubusercontent.com/47010164/59816003-0eca9d80-92e0-11e9-8b4d-7b5e16fe843d.png)
+![Books-2](https://user-images.githubusercontent.com/47010164/59816006-0ffbca80-92e0-11e9-84dd-0888ecf046f5.png)
+![Books-3](https://user-images.githubusercontent.com/47010164/59816046-33267a00-92e0-11e9-8a07-ac5483933e33.png)
+![Books-4](https://user-images.githubusercontent.com/47010164/59816048-34f03d80-92e0-11e9-8f8a-d5d43213b639.png)
+![Books-5](https://user-images.githubusercontent.com/47010164/59816047-3457a700-92e0-11e9-9455-876a9533f5ab.png)
 
 > **Limitation**
 > ***
