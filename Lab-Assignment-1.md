@@ -92,6 +92,37 @@ For reference, use the image above and show your implementation through map-redu
 ![lab1q2output2](https://user-images.githubusercontent.com/47010164/59978147-f76d0800-959e-11e9-8993-a11fa85b31b5.PNG)
 ![lab1q2output3](https://user-images.githubusercontent.com/47010164/59978149-fe941600-959e-11e9-9db4-a9a94bc2bd4a.PNG)
 
+> ### Hive Queries
+> ***
+Q3	Consider one of the following use cases, 
+
+A.	Zomato Restaurants Data 
+
+https://www.kaggle.com/shrutimehta/zomato-restaurants-data
+
+B.	Super Heros Dataset 
+
+https://www.kaggle.com/claudiodavi/superhero-set/data
+
+C.	Google Job Skills Dataset
+ 
+https://www.kaggle.com/niyamatalmass/google-job-skills/data
+
+D.	Seinfeld Chronicles Dataset 
+
+https://www.kaggle.com/thec03u5/seinfeld-chronicles/data
+
+ HIVE USECASE
+
+a.	Create a Hive Table including Complex Data Types
+
+b.	Use built-in functions in your queries
+
+c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box
+
+> ### Solution-3
+> ***
+
 Limitation
 Conclusion
 References
