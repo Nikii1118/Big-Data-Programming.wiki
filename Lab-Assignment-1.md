@@ -66,13 +66,31 @@ For reference, use the image above and show your implementation through map-redu
 
 > ### Solution-2
 > ***
+### Workflow Diagram
+![savesnip1](https://user-images.githubusercontent.com/47010164/59978226-e1137c00-959f-11e9-992c-df9db248770d.PNG)
+### Input File-1
 ![lab1q2input1](https://user-images.githubusercontent.com/47010164/59978141-e7552880-959e-11e9-8fe9-7692e589cdbc.PNG)
+### Input File-2
 ![lab1Q2input2](https://user-images.githubusercontent.com/47010164/59978142-e8865580-959e-11e9-8ffa-29f54a117a28.PNG)
+
+### Input File -3 
 ![lab1q3input3](https://user-images.githubusercontent.com/47010164/59978143-eb814600-959e-11e9-8494-184012a23389.PNG)
+
+### Mapper Algorithm
+
+![save2](https://user-images.githubusercontent.com/47010164/59978221-da850480-959f-11e9-8d68-7aec15eff6c4.PNG)
+
+### Reducer Algoithm
+![save3](https://user-images.githubusercontent.com/47010164/59978223-dbb63180-959f-11e9-852c-ad315fb0370a.PNG)
+![save4](https://user-images.githubusercontent.com/47010164/59978224-dd7ff500-959f-11e9-9dc9-098e61838c16.PNG)
+
+### Running the Program
+![lab1Q2](https://user-images.githubusercontent.com/47010164/59978219-d2c56000-959f-11e9-8f99-a5925de88585.PNG)
+
+### Ouptut Files
 ![labq2output1](https://user-images.githubusercontent.com/47010164/59978146-f5a34480-959e-11e9-8d39-2691c155f884.PNG)
 ![lab1q2output2](https://user-images.githubusercontent.com/47010164/59978147-f76d0800-959e-11e9-8993-a11fa85b31b5.PNG)
 ![lab1q2output3](https://user-images.githubusercontent.com/47010164/59978149-fe941600-959e-11e9-9db4-a9a94bc2bd4a.PNG)
-
 
 Limitation
 Conclusion
