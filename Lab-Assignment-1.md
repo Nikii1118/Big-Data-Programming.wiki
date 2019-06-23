@@ -29,7 +29,14 @@ We have used the following features:
 
 > ### Questions
 > ***
-1) hadoop MaapReduce:
+
+1. Hadoop MapReduce Algorithm
+
+Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2: 
+
+https://umkc.box.com/s/jhpgd8yeerlkurqwjtgp5ej5izpt47lk 
+
+Write a report including your algorithm and result screenshots.
 
 
 Limitation
