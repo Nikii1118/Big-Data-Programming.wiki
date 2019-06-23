@@ -57,6 +57,9 @@ Write a report including your algorithm and result screenshots.
 
 ![mapredalgo2](https://user-images.githubusercontent.com/47010164/59977937-d86d7680-959c-11e9-9be0-3ba57db46d77.PNG)
 
+### Running the Program
+![lab1Q1](https://user-images.githubusercontent.com/47010164/59979081-892d4300-95a8-11e9-95a4-04bcbb6e528f.PNG)
+
 ### Output
 ![labq1ouput](https://user-images.githubusercontent.com/47010164/59977938-dacfd080-959c-11e9-8204-a2ef446dec5b.PNG)
 
