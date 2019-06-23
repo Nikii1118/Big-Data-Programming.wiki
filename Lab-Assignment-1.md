@@ -21,3 +21,18 @@ We have used the following features:
 
 3) Apache solr 
 
+> ### Datasets used
+> ***
+
+1) Zomato Dataset
+2) SuperHero Dataset
+
+> ### Questions
+> ***
+1) hadoop MaapReduce:
+
+
+Limitation
+Conclusion
+References
+contributions
