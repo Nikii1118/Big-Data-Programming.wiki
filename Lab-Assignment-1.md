@@ -118,7 +118,7 @@ D.	Seinfeld Chronicles Dataset
 
 https://www.kaggle.com/thec03u5/seinfeld-chronicles/data
 
- HIVE USECASE
+** HIVE USECASE**
 
 a.	Create a Hive Table including Complex Data Types
 
@@ -161,17 +161,49 @@ c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic d
 ### Query-10 Display records where average cost for 2 is more than 25 and limit the output to 2
 <img width="960" alt="Query 9 - Display records where average cost for 2 is more than 25 and limit the output to 2 records" src="https://user-images.githubusercontent.com/47010164/59978442-c3dfad00-95a1-11e9-8c81-b3e864a1a56d.PNG">
 
-Q4 SOLR USECASE
+**Q4 SOLR USECASE**
 
 a.	Create a Solr Collection including our own Field Types
+
 b.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, 
         etc.). Use your innovation to think out of box. Implement at least 5 nested queries among the 10. 
+
 c.	Record the time execution for the queries.
 
 Write a report including your algorithm and result screenshots.
 
 > ### Solution-4
 > ***
+
+### Configs:
+
+Modify films schema:
+1. gedit /tmp/films/conf/schema.xml
+
+2.  add these lines:
+   <field name="Gender" type="string" indexed="true" stored="true" />
+   <field name="Eye color" type="string" indexed="true" stored="true" />
+   <field name="Race" type="string" indexed="true" stored="true" />
+   <field name="Hair color" type="string" indexed="true" stored="true" />
+   <field name="Height" type="double" indexed="true" stored="true" />
+   <field name="Publisher" type="string" indexed="true" stored="true" />
+   <field name="Skin color" type="string" indexed="true" stored="true" />
+   <field name="Alignment" type="string" indexed="true" stored="true" />
+   <field name="Weight" type="double" indexed="true" stored="true" />
+
+3. Delete any fields which duplicate these names
+
+4. Create instancedir:
+
+    solr instancedir --create superheros /tmp/films
+
+5. Create collection:
+    solr collection --create superheros
+
+6. Copy/Paste CSV in Solr UI
+
+7. Query away
+ 
 **Non-nested Queries**
 ### Solr1 - returns name, Gender, Race and BMI (Body Mass Index) for each character.  BMI is calculated as weight/height2 for metric.  The 4th param of fl computes that function.
 
@@ -229,6 +261,7 @@ Write a report including your algorithm and result screenshots.
 > ***
 
 http://stevekrenzel.com/finding-friends-with-mapreduce
+
 
 > ### Contribution
 > ***
