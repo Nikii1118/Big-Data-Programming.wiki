@@ -9,3 +9,5 @@ This assignment teaches us some practical problem which include the concept of M
 > ### Objective
 
 > ***
+To learn and implement the problems provided in the assignment which improves our logical thinking and get familiar with the Big Data Programming Concepts.
+
