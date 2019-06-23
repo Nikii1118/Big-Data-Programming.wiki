@@ -122,7 +122,49 @@ c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic d
 
 > ### Solution-3
 > ***
+### Query -1 Display 6 recorde for online booking with resturant id and address
+<img width="802" alt="Query 1 - Display 6 records for has online booking with restaurant id and address" src="https://user-images.githubusercontent.com/47010164/59978425-b0344680-95a1-11e9-8ef6-0195f669ead0.PNG">
 
+### Query-2 Display country code 14 resturant id and name sort it by ascending order
+<img width="504" alt="Query 2 - for country code 14 display restaurant id and name n order by restaurant id" src="https://user-images.githubusercontent.com/47010164/59978426-b1657380-95a1-11e9-93a9-02de4f0ead20.PNG">
+
+### Query-3 Display Country code for value Davenport
+<img width="393" alt="Query 3-For Davenport show country code" src="https://user-images.githubusercontent.com/47010164/59978429-b4606400-95a1-11e9-90c6-fb4004d7a887.PNG">
+
+### Query-4 To display the address for city Des moines
+<img width="508" alt="Query 4- Addresses for city Des moines" src="https://user-images.githubusercontent.com/47010164/59978432-b75b5480-95a1-11e9-9680-5f9166addd3c.PNG">
+
+### Query -5 Display table information for country code 14
+<img width="957" alt="Query 5 updated- Display table info for country code 14" src="https://user-images.githubusercontent.com/47010164/59978433-b9251800-95a1-11e9-9ea1-039fb77f689a.PNG">
+
+### Query-6 Display all records for restaurant Shirley Display  
+<img width="928" alt="Query 6 - for restaurant Shirley Display all records" src="https://user-images.githubusercontent.com/47010164/59978436-bb877200-95a1-11e9-90ca-69c2013c1665.PNG">
+
+### Query-7 Show 5 records for price range greater than 3.
+<img width="953" alt="Query 7 - Show 5 records for price range greater than 3" src="https://user-images.githubusercontent.com/47010164/59978437-bde9cc00-95a1-11e9-80ad-f307be781c12.PNG">
+
+### Query-8 New table
+<img width="612" alt="Query 8 1 - New table" src="https://user-images.githubusercontent.com/47010164/59978438-bfb38f80-95a1-11e9-9775-d8d2b81d7f95.PNG">
+
+### Query-8.2 Join operation
+<img width="960" alt="Query 8 2 - Join Operation 
+
+### Query-9 Show restaurant name in city Boise
+<img width="366" alt="Query 10 - Show restautant names in city Boise" src="https://user-images.githubusercontent.com/47010164/59978445-cb9f5180-95a1-11e9-873e-c8fd9fba49ac.PNG">
+
+### Query-10 Display records where average cost for 2 is more than 25 and limit the output to 2
+<img width="960" alt="Query 9 - Display records where average cost for 2 is more than 25 and limit the output to 2 records" src="https://user-images.githubusercontent.com/47010164/59978442-c3dfad00-95a1-11e9-8c81-b3e864a1a56d.PNG">
+
+Q4 SOLR USECASE
+
+a.	Create a Solr Collection including our own Field Types
+b.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, 
+        etc.). Use your innovation to think out of box. Implement at least 5 nested queries among the 10. 
+c.	Record the time execution for the queries.
+
+Write a report including your algorithm and result screenshots.
+
+Solution-4  
 Limitation
 Conclusion
 References
