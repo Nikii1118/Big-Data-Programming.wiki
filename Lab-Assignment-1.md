@@ -11,3 +11,13 @@ This assignment teaches us some practical problem which include the concept of M
 > ***
 To learn and implement the problems provided in the assignment which improves our logical thinking and get familiar with the Big Data Programming Concepts.
 
+> ### Features
+> ***
+We have used the following features:
+
+1) Eclipse
+
+2) cloudera Terminal
+
+3) Apache solr 
+
