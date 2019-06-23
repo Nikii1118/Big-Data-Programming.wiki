@@ -1,6 +1,9 @@
 > ### Author
 > ***
-Nikita Goyal Class ID -9 LAB ID-8
+**LAB ID-8**
+1) Nikita Goyal Class ID -9 
+2) Maseerah Muradabadi Class ID- 20
+3) Eric Chadwick Class ID - 2
 
 > ### Introduction
 > ***
@@ -164,8 +167,86 @@ c.	Record the time execution for the queries.
 
 Write a report including your algorithm and result screenshots.
 
-Solution-4  
-Limitation
-Conclusion
-References
-contributions
+> ### Solution-4
+> ***
+Non-nested Queries
+### Solr1 - returns name, Gender, Race and BMI (Body Mass Index) for each character.  BMI is calculated as weight/height2 for metric.  The 4th param of fl computes that function.
+
+![Solr1](https://user-images.githubusercontent.com/47010164/59978623-fab6c280-95a3-11e9-9c4f-a5994a33c132.png)
+
+### Solr2 - returns name, Height and Weight for all Female characters filtered by 0<weight<200  (there are some negative heights and weights in the data). Could be thought of as making a Basketball team.
+
+![Solr2](https://user-images.githubusercontent.com/47010164/59978624-fc808600-95a3-11e9-86e3-54ecc8640333.png)
+
+### Solr3 - returns name, Gender, Height, Weight and Alignment for all characters of unknown race. A list of species for research.
+
+![Solr3](https://user-images.githubusercontent.com/47010164/59978627-01453a00-95a4-11e9-8d1e-ddc53aa7aa35.png)
+
+### Solr4 - return all fields for all characters whose Eye color is not blue, green or brown.  Basically a list of all characters with abnormal Eye color.
+
+![Solr4](https://user-images.githubusercontent.com/47010164/59978630-04402a80-95a4-11e9-98a9-3468181e35e5.png)
+
+### Solr5 - return all fields for all characters whose Publisher is not Marvel or DC, sorted by publisher and then sorted by name.  So basically a list of characters from the small studios.
+
+![Solr5](https://user-images.githubusercontent.com/47010164/59978632-073b1b00-95a4-11e9-8fed-b9e1a00bf5ce.png)
+
+Nested Queries
+*NOTE -  the <AND _query_:"someField:someValue"> syntax denotes the nested query.
+
+### Solr6 - return all fields for all characters whose name contains "man" (outer) from all characters whose Gender is Male (inner).  So it's a list of characters with uncreative names.
+
+![Solr6](https://user-images.githubusercontent.com/47010164/59978634-0c986580-95a4-11e9-9476-d6a839c5bc5a.png)
+
+### Solr7 - return name, Gender, Race, Height and Weight of all characters who are approximately my size (yes, I fall in those ranges).  Weight is inner query and Height is outer.
+
+![Solr7](https://user-images.githubusercontent.com/47010164/59978635-0f935600-95a4-11e9-852b-65394968a12c.png)
+
+### Solr8 - return all fields for all characters whose Race is Human (outer) and whose Weight is less than 0 (inner) in descending order by Height.  So essentially a list of humans with unknown weight.
+
+![Solr8](https://user-images.githubusercontent.com/47010164/59978636-11f5b000-95a4-11e9-9314-f588069f2281.png)
+
+### Solr9 - return all fields for all characters whose publisher is Marvel (inner) and whose Alignment is bad (outer) sorted by Race descending and then sorted by name ascending.  Basically a list of all the Marvel bad guys.
+![Solr9](https://user-images.githubusercontent.com/47010164/59978638-14f0a080-95a4-11e9-84eb-b26c187280b3.png)
+
+### Solr10 - return all fields for all characters whose Publisher is DC (inner) and whose Hair color is Blond (outer) filtered by Height and Weight in the range of classical attractiveness.  So it's a list of the Blond DC heartthrobs.
+
+![Solr10](https://user-images.githubusercontent.com/47010164/59978640-17eb9100-95a4-11e9-8fec-4e098af2eb12.png)
+  
+> ###  Limitation
+
+> ***
+
+1) We were not able to run MapReduce on Intellij. There were a lot of errors. We shifted to the Eclipse and we perform the logic for the MapReduce Problems.
+2) Eclipse configuration also took some time to understand.
+
+> ### Conclusion
+> ***
+ We have learnt some advanced concepts of Mapreduce, Hive and Apache Solr.
+> ### References
+> ***
+
+http://stevekrenzel.com/finding-friends-with-mapreduce
+
+> ### Contribution
+> ***
+**Mapreduce Problem:**
+**Usecase-1**
+1) Mapper algorithm: Eric chadwick
+2) Reducer Algorithm: Maseerah Muradabadi, Nikita Goyal
+
+**Usecase-2**
+
+1) Mapper and Input: Nikita Goyal
+2) Reducer: Eric Chadwick and Maseerah Muradabadi
+
+**Hive Usecase:**
+
+1) 4 queries -Maseeerah Muradabadi
+2) 3 queries -Nikita Goyal
+2) 3 Queries- Eric chadwick
+
+**Solr Usecase:**
+
+1) 4 Nested queries: Eric Chadwick
+2) 3 Queries: Nikita Goyal
+3) 3 queries : Maseerah Muradabadi
