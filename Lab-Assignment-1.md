@@ -1,6 +1,6 @@
 > ### Author
 > ***
-**LAB ID-8**
+  **LAB ID-8**
 1) Nikita Goyal Class ID -9 
 2) Maseerah Muradabadi Class ID- 20
 3) Eric Chadwick Class ID - 2
@@ -172,7 +172,7 @@ Write a report including your algorithm and result screenshots.
 
 > ### Solution-4
 > ***
-Non-nested Queries
+**Non-nested Queries**
 ### Solr1 - returns name, Gender, Race and BMI (Body Mass Index) for each character.  BMI is calculated as weight/height2 for metric.  The 4th param of fl computes that function.
 
 ![Solr1](https://user-images.githubusercontent.com/47010164/59978623-fab6c280-95a3-11e9-9c4f-a5994a33c132.png)
@@ -193,7 +193,7 @@ Non-nested Queries
 
 ![Solr5](https://user-images.githubusercontent.com/47010164/59978632-073b1b00-95a4-11e9-8fed-b9e1a00bf5ce.png)
 
-Nested Queries
+**Nested Queries**
 *NOTE -  the <AND _query_:"someField:someValue"> syntax denotes the nested query.
 
 ### Solr6 - return all fields for all characters whose name contains "man" (outer) from all characters whose Gender is Male (inner).  So it's a list of characters with uncreative names.
