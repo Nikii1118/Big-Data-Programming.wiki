@@ -264,6 +264,8 @@ Modify films schema:
 > ***
 
 http://stevekrenzel.com/finding-friends-with-mapreduce
+https://acadgild.com/blog/hive-complex-data-types-with-examples
+https://lucene.apache.org/solr/guide/6_6/introduction-to-solr-indexing.html
 
 
 > ### Contribution
