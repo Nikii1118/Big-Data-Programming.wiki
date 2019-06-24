@@ -183,14 +183,23 @@ Modify films schema:
 1. gedit /tmp/films/conf/schema.xml
 
 2.  add these lines:
+
    <field name="Gender" type="string" indexed="true" stored="true" />
+
    <field name="Eye color" type="string" indexed="true" stored="true" />
+
    <field name="Race" type="string" indexed="true" stored="true" />
+
    <field name="Hair color" type="string" indexed="true" stored="true" />
+
    <field name="Height" type="double" indexed="true" stored="true" />
+
    <field name="Publisher" type="string" indexed="true" stored="true" />
+
    <field name="Skin color" type="string" indexed="true" stored="true" />
+
    <field name="Alignment" type="string" indexed="true" stored="true" />
+
    <field name="Weight" type="double" indexed="true" stored="true" />
 
 3. Delete any fields which duplicate these names
