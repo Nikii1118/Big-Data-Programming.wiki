@@ -128,6 +128,7 @@ c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic d
 
 > ### Solution-3
 > ***
+**We have used a zomato restaurant data**
 ### Query -1 Display 6 recorde for online booking with resturant id and address
 <img width="802" alt="Query 1 - Display 6 records for has online booking with restaurant id and address" src="https://user-images.githubusercontent.com/47010164/59978425-b0344680-95a1-11e9-8ef6-0195f669ead0.PNG">
 
@@ -153,6 +154,7 @@ c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic d
 <img width="612" alt="Query 8 1 - New table" src="https://user-images.githubusercontent.com/47010164/59978438-bfb38f80-95a1-11e9-9775-d8d2b81d7f95.PNG">
 
 ### Query-8.1 Join operation
+<img width="960" alt="Query 8 2 - Join Operation output" src="https://user-images.githubusercontent.com/47010164/60020781-52ae0180-9656-11e9-877d-5456bdeb41fd.PNG">
 
 
 ### Query-9 Show restaurant name in city Boise
@@ -204,6 +206,7 @@ Modify films schema:
 
 7. Query away
  
+**We have used superhero dataset**
 **Non-nested Queries**
 ### Solr1 - returns name, Gender, Race and BMI (Body Mass Index) for each character.  BMI is calculated as weight/height2 for metric.  The 4th param of fl computes that function.
 
