@@ -152,8 +152,8 @@ c.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic d
 ### Query-8 New table
 <img width="612" alt="Query 8 1 - New table" src="https://user-images.githubusercontent.com/47010164/59978438-bfb38f80-95a1-11e9-9775-d8d2b81d7f95.PNG">
 
-### Query-8.2 Join operation
-<img width="960" alt="Query 8 2 - Join Operation 
+### Query-8.1 Join operation
+
 
 ### Query-9 Show restaurant name in city Boise
 <img width="366" alt="Query 10 - Show restautant names in city Boise" src="https://user-images.githubusercontent.com/47010164/59978445-cb9f5180-95a1-11e9-873e-c8fd9fba49ac.PNG">
