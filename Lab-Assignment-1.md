@@ -300,3 +300,4 @@ https://lucene.apache.org/solr/guide/6_6/introduction-to-solr-indexing.html
 1) 4 Nested queries: Eric Chadwick
 2) 3 Queries: Nikita Goyal
 3) 3 queries : Maseerah Muradabadi
+
