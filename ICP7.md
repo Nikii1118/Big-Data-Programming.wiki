@@ -11,7 +11,7 @@ In this lecture, we discussed some basic queries about Cassandra and do the inst
 > ***
 
 In this class, We have used the following things to implement the ICP:
-1) Windows Command promt
+1) Windows Command prompt
 2) Cassandra shell
 
 > **Questions**
