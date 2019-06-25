@@ -66,7 +66,9 @@ Installation on windows took a lot of time.
 > ***
 We learnt apache cassandra basic queries.
 
-References
+> **References**
+> ***
+
 Class lecture 7 ppt
 
 
