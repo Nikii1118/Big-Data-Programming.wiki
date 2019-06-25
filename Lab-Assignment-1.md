@@ -303,10 +303,15 @@ https://lucene.apache.org/solr/guide/6_6/introduction-to-solr-indexing.html
 
 ### Percentage of contribution:
 70% of map-reduce- Nikita goyal
+
 30% of map-reduce- Maeerah and Eric
+
 70% of hive - Maseerah
+
 30% of hive- Eric and Nikita
+
 70% of solar- Eric Chadwick
+
 30% of solar- Nikita and Maseerah
 
 Masserah and Eric send me the screenshots and write up about solar and Hive and nikita made the wiki 
