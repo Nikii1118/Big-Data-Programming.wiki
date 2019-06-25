@@ -51,11 +51,13 @@ Write a report including your algorithm and result screenshots.
 ![lab1q1input](https://user-images.githubusercontent.com/47010164/59977947-f20ebe00-959c-11e9-81de-7d3d8d5bc3f4.PNG)
 
 ### Map Algorithm
-![savealgo1](https://user-images.githubusercontent.com/47010164/59977928-c68bd380-959c-11e9-972a-5b70cf2dc53a.PNG)
+
+![lab1 1](https://user-images.githubusercontent.com/47010164/60067553-b5dc7a00-96d0-11e9-82ff-18edc8a75b95.PNG)
+
 
 ### Reduce Algorithm
 
-![mapredalgo2](https://user-images.githubusercontent.com/47010164/59977937-d86d7680-959c-11e9-9be0-3ba57db46d77.PNG)
+![reducer1](https://user-images.githubusercontent.com/47010164/60067531-9ba29c00-96d0-11e9-8fdc-6507bd7f3132.PNG)
 
 ### Running the Program
 ![lab1Q1](https://user-images.githubusercontent.com/47010164/59979081-892d4300-95a8-11e9-95a4-04bcbb6e528f.PNG)
@@ -82,13 +84,9 @@ For reference, use the image above and show your implementation through map-redu
 ### Input File -3 
 ![lab1q3input3](https://user-images.githubusercontent.com/47010164/59978143-eb814600-959e-11e9-8494-184012a23389.PNG)
 
-### Mapper Algorithm
+### Mapper and Reducer Algorithm
 
-![save2](https://user-images.githubusercontent.com/47010164/59978221-da850480-959f-11e9-8d68-7aec15eff6c4.PNG)
-
-### Reducer Algoithm
-![save3](https://user-images.githubusercontent.com/47010164/59978223-dbb63180-959f-11e9-852c-ad315fb0370a.PNG)
-![save4](https://user-images.githubusercontent.com/47010164/59978224-dd7ff500-959f-11e9-9dc9-098e61838c16.PNG)
+![mapper-reducer2](https://user-images.githubusercontent.com/47010164/60067538-a3fad700-96d0-11e9-8985-4d3273b8b051.PNG)
 
 ### Running the Program
 ![lab1Q2](https://user-images.githubusercontent.com/47010164/59978219-d2c56000-959f-11e9-8f99-a5925de88585.PNG)
