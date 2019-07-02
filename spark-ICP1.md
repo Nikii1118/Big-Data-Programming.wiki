@@ -78,7 +78,7 @@ Two Transformation:
 ![input2](https://user-images.githubusercontent.com/47010164/60552323-f2712c80-9cf3-11e9-8e41-cf005a3d8d06.PNG)
 
  **Code:**
-**I have used Map ,partition and groupby function in this code**
+**I have used Map ,Range partitioner and groupby function in this code**
 
 ![spark4](https://user-images.githubusercontent.com/47010164/60552305-de2d2f80-9cf3-11e9-9bf6-68822f133048.PNG)
 
