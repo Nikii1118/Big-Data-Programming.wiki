@@ -40,6 +40,57 @@ Q1.Spark Programming: Write a spark program with an interesting use case using t
 
 > **Solution**
 > ***
+**Input**
 
-Q2 Secondary Sorting in Map Reduce
+![sparkinput](https://user-images.githubusercontent.com/47010164/60552306-dff6f300-9cf3-11e9-90c7-5aaf95c72394.PNG)
+ 
+**Code:**
+**We used Map and reduce functions in scala to implement word count**
 
+Two Actions used: 
+
+1) count
+
+2) foreach
+
+Two Transformation:
+
+1) groupByKey
+
+2) sortByKey
+
+![spak1](https://user-images.githubusercontent.com/47010164/60552298-d7062180-9cf3-11e9-860e-545ee8eb8685.PNG)
+
+**Output:**
+
+![spark2](https://user-images.githubusercontent.com/47010164/60552302-db323f00-9cf3-11e9-9cb2-4b64f793068b.PNG)
+![spark3](https://user-images.githubusercontent.com/47010164/60552304-dc636c00-9cf3-11e9-8941-61349a98e55e.PNG)
+
+
+
+**Q2 Secondary Sorting in Map Reduce**
+![snip1](https://user-images.githubusercontent.com/47010164/60552297-d5d4f480-9cf3-11e9-82a0-5dfc20e1d260.PNG)
+
+> **Solution:**
+> ***
+**Input**
+
+![input2](https://user-images.githubusercontent.com/47010164/60552323-f2712c80-9cf3-11e9-8e41-cf005a3d8d06.PNG)
+
+ **Code:**
+**I have used Map ,partition and groupby function in this code**
+
+![spark4](https://user-images.githubusercontent.com/47010164/60552305-de2d2f80-9cf3-11e9-9bf6-68822f133048.PNG)
+
+**Output of Mapping phase**
+
+![sparkout1](https://user-images.githubusercontent.com/47010164/60552318-ea18f180-9cf3-11e9-8252-1c9c12da4af9.PNG)
+
+**Output of partition phase**
+
+![sparkou5](https://user-images.githubusercontent.com/47010164/60552313-e5ecd400-9cf3-11e9-8c4f-4c996997921e.PNG)
+![sparkou6](https://user-images.githubusercontent.com/47010164/60552315-e84f2e00-9cf3-11e9-9b19-cfe8d1873939.PNG)
+
+**Output of reduce phase**
+
+![sparkout2](https://user-images.githubusercontent.com/47010164/60552319-ebe2b500-9cf3-11e9-8f4b-585b75d6c169.PNG)
