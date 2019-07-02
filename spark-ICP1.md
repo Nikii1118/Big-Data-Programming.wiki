@@ -94,3 +94,20 @@ Two Transformation:
 **Output of reduce phase**
 
 ![sparkout2](https://user-images.githubusercontent.com/47010164/60552319-ebe2b500-9cf3-11e9-8f4b-585b75d6c169.PNG)
+
+> **Limitations**
+> ***
+1) We were new to scala programming so how mapping and reducing functions work little hard to analyze.
+
+> **Conclusion:**
+
+> ***
+
+We learnt how to code in scala language.
+
+> **References**
+
+> ***
+
+1) 
+
