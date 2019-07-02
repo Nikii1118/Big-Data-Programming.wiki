@@ -15,21 +15,25 @@ The features we have used in this module are:
 
 > **Configs**
 > ***
-On windows 10
+On windows 10:
 1) Download Intellij
 
-2) Download Apache spark
+2) Download Apache spark.
 
 3) Download winUtils.exec
 
-4) Keep winutils.exec in C/winutils/bin folder
+4) Keep winutils.exec in C/winutils/bin folder.
 
 5) Set environment variables:
 
-                set Hadoop_Home C/Hadoop
+                set Hadoop_Home: C/Hadoop
 
                 set Spark_home: C/spark
 
 6) Set path in users as apache spark as %apark_home%/bin
 
-7) Open command prompt and type spark-shell
+7) Open command prompt and type spark-shell.
+
+> **Questions**
+> ***
+1.Spark Programming: Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count).
