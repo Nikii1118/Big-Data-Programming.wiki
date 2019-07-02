@@ -2,6 +2,9 @@
 > ***
 Nikita Goyal Class Id -9
 
+**Link of Video for Question-2:**
+https://drive.google.com/file/d/1kLB5k4RLwr-JekxeUSgECN-L6vziyLem/view?usp=sharing
+
 > **Introduction**
 > ***
 In this lecture, we discussed about the apache spark installation, programming in scala, using mapreduce we learnt wordcount problems.
