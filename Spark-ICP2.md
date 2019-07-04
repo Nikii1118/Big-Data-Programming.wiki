@@ -10,4 +10,7 @@ In this class, we solve some advance concepts of apache spark using scala.
 > ***
 In this ICP we have used the following things:
 1) Intellij
-2) 
+2) scala
+
+> **Questions**
+> ***
