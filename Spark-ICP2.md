@@ -44,11 +44,12 @@ Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 
 
 **2.Breadth First Search**
- Code:
+
+ **Code:**
 
 ![bfs1](https://user-images.githubusercontent.com/47010164/60638052-7acdfb00-9de2-11e9-8fa6-7c5ec63a3d64.PNG)
 
-Output:
+**Output**:
 
 ![merge2](https://user-images.githubusercontent.com/47010164/60638065-891c1700-9de2-11e9-92b6-41b92b04d877.PNG)
 
