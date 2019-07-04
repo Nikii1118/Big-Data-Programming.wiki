@@ -14,3 +14,13 @@ In this ICP we have used the following things:
 
 > **Questions**
 > ***
+1.**Merge Sort Algorithm **
+Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
+
+> **Solution-1**
+> ***
+
+
+
+2.Breadth First SearchImplement
+ Breadth First Search in Graph in Apache Spark
