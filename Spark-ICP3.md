@@ -47,6 +47,7 @@ We have used the following features for this ICP
 
 **Output**
 
+![df10](https://user-images.githubusercontent.com/47010164/60856957-86e4fe80-a1ce-11e9-981c-e92bb8affa09.PNG)
 
 
 **Part –2:**
@@ -57,8 +58,24 @@ We have used the following features for this ICP
 
 ![df20](https://user-images.githubusercontent.com/47010164/60856933-72086b00-a1ce-11e9-9341-5bfe60235eed.PNG)
 
-![df10](https://user-images.githubusercontent.com/47010164/60856957-86e4fe80-a1ce-11e9-981c-e92bb8affa09.PNG)
+**Table-1**
+
+![df5](https://user-images.githubusercontent.com/47010164/60856970-8fd5d000-a1ce-11e9-803b-5e93a7c5ae89.PNG)
+
+**Table-2**
+
+![df6](https://user-images.githubusercontent.com/47010164/60856967-8e0c0c80-a1ce-11e9-9bc7-fe17092d6ade.PNG)
+
+**Left Outer Join**
+
+![df1](https://user-images.githubusercontent.com/47010164/60856999-a67c2700-a1ce-11e9-8779-d2496e320844.PNG)
+
+**Inner Join**
+
 ![df9](https://user-images.githubusercontent.com/47010164/60856960-88162b80-a1ce-11e9-9284-8a4fc21406a0.PNG)
+
+**Right outer Join**
+
 ![df8](https://user-images.githubusercontent.com/47010164/60856961-89dfef00-a1ce-11e9-8f34-712839dce0c1.PNG)
 
 **Aggregate Queries**
@@ -71,16 +88,10 @@ We have used the following features for this ICP
 
 ![df13](https://user-images.githubusercontent.com/47010164/60856947-7cc30000-a1ce-11e9-8989-ea0de326fa70.PNG)
 
-
-![df6](https://user-images.githubusercontent.com/47010164/60856967-8e0c0c80-a1ce-11e9-9bc7-fe17092d6ade.PNG)
-![df5](https://user-images.githubusercontent.com/47010164/60856970-8fd5d000-a1ce-11e9-803b-5e93a7c5ae89.PNG)
 ![df4](https://user-images.githubusercontent.com/47010164/60856976-919f9380-a1ce-11e9-8161-c6840b463cbf.PNG)
 
 
-![df1](https://user-images.githubusercontent.com/47010164/60856999-a67c2700-a1ce-11e9-8779-d2496e320844.PNG)
-
-
-2.Write a query to fetch 13th Row in the dataset.
+**2.Write a query to fetch 13th Row in the dataset.**
  
 ![df18](https://user-images.githubusercontent.com/47010164/60856934-73d22e80-a1ce-11e9-9129-3acf710b0409.PNG)
 
@@ -88,3 +99,9 @@ We have used the following features for this ICP
 
 ![df12](https://user-images.githubusercontent.com/47010164/60856948-7df42d00-a1ce-11e9-9a22-b013b399ac0d.PNG)
 
+**Limitation**
+To get duplicate values was difficult to find.
+
+**Conclusion**
+
+The basic commands were understandable and learnt.
