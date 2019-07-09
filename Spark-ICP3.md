@@ -88,8 +88,6 @@ We have used the following features for this ICP
 
 ![df13](https://user-images.githubusercontent.com/47010164/60856947-7cc30000-a1ce-11e9-8989-ea0de326fa70.PNG)
 
-![df4](https://user-images.githubusercontent.com/47010164/60856976-919f9380-a1ce-11e9-8161-c6840b463cbf.PNG)
-
 
 **2.Write a query to fetch 13th Row in the dataset.**
  
