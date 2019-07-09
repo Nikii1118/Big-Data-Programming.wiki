@@ -99,9 +99,13 @@ We have used the following features for this ICP
 
 ![df12](https://user-images.githubusercontent.com/47010164/60856948-7df42d00-a1ce-11e9-9a22-b013b399ac0d.PNG)
 
-**Limitation**
+> **Limitation**
+> ***
+
 To get duplicate values was difficult to find.
 
-**Conclusion**
+> **Conclusion**
+
+> ***
 
 The basic commands were understandable and learnt.
