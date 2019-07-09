@@ -47,7 +47,7 @@ We have used the following features for this ICP
 
 **Output**
 
-![df11](https://user-images.githubusercontent.com/47010164/60856953-8482a480-a1ce-11e9-8621-870e5264cebd.PNG)
+
 
 **Part –2:**
 
@@ -56,8 +56,6 @@ We have used the following features for this ICP
 **Join Queries**
 
 ![df20](https://user-images.githubusercontent.com/47010164/60856933-72086b00-a1ce-11e9-9341-5bfe60235eed.PNG)
-![df13](https://user-images.githubusercontent.com/47010164/60856947-7cc30000-a1ce-11e9-8989-ea0de326fa70.PNG)
-![df12](https://user-images.githubusercontent.com/47010164/60856948-7df42d00-a1ce-11e9-9a22-b013b399ac0d.PNG)
 
 ![df10](https://user-images.githubusercontent.com/47010164/60856957-86e4fe80-a1ce-11e9-981c-e92bb8affa09.PNG)
 ![df9](https://user-images.githubusercontent.com/47010164/60856960-88162b80-a1ce-11e9-9284-8a4fc21406a0.PNG)
@@ -65,7 +63,14 @@ We have used the following features for this ICP
 
 **Aggregate Queries**
 
-![df18](https://user-images.githubusercontent.com/47010164/60856934-73d22e80-a1ce-11e9-9129-3acf710b0409.PNG)
+![df17](https://user-images.githubusercontent.com/47010164/60856935-75035b80-a1ce-11e9-96e5-9b571a7b0b6f.PNG)
+
+**Output**
+
+![df11](https://user-images.githubusercontent.com/47010164/60856953-8482a480-a1ce-11e9-8621-870e5264cebd.PNG)
+
+![df13](https://user-images.githubusercontent.com/47010164/60856947-7cc30000-a1ce-11e9-8989-ea0de326fa70.PNG)
+
 
 ![df6](https://user-images.githubusercontent.com/47010164/60856967-8e0c0c80-a1ce-11e9-9bc7-fe17092d6ade.PNG)
 ![df5](https://user-images.githubusercontent.com/47010164/60856970-8fd5d000-a1ce-11e9-803b-5e93a7c5ae89.PNG)
@@ -75,7 +80,11 @@ We have used the following features for this ICP
 ![df1](https://user-images.githubusercontent.com/47010164/60856999-a67c2700-a1ce-11e9-8779-d2496e320844.PNG)
 
 
-2.Write a query to fetch 13th Row in the dataset. 
+2.Write a query to fetch 13th Row in the dataset.
+ 
+![df18](https://user-images.githubusercontent.com/47010164/60856934-73d22e80-a1ce-11e9-9129-3acf710b0409.PNG)
 
-![df17](https://user-images.githubusercontent.com/47010164/60856935-75035b80-a1ce-11e9-96e5-9b571a7b0b6f.PNG)
+**Output**
+
+![df12](https://user-images.githubusercontent.com/47010164/60856948-7df42d00-a1ce-11e9-9a22-b013b399ac0d.PNG)
 
