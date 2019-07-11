@@ -19,3 +19,10 @@ In this lesson we used the following:
 
 > **Questions**
 > ***
+
+**1.Spark Streamingusing Log File Generator: Spark Streaming using log file generator. Use the instructions in the slides**
+
+
+
+
+2.Spark Streamingfor TCP Socket: Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.Hint:For Netcat utility in Windowshttps://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
