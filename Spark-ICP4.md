@@ -21,7 +21,9 @@ In this lesson we used the following:
 > ***
 
 **1.Spark Streaming using Log File Generator: Spark Streaming using log file generator. Use the instructions in the slides**
+
 **Code**
+
 ![code](https://user-images.githubusercontent.com/47010164/61020242-a876ef00-a362-11e9-9f15-e1f862e84eb7.PNG)
 
 **Output**
