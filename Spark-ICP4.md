@@ -42,7 +42,7 @@ In this lesson we used the following:
 > ***
 
 
-1)Running both the files together and understanding the concept was little difficult
+Running both the files together and understanding the concept was little difficult
 
 > **Conclusion**
 > ***
