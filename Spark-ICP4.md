@@ -20,7 +20,7 @@ In this lesson we used the following:
 > **Questions**
 > ***
 
-**1.Spark Streamingusing Log File Generator: Spark Streaming using log file generator. Use the instructions in the slides**
+**1.Spark Streaming using Log File Generator: Spark Streaming using log file generator. Use the instructions in the slides**
 
 
 
