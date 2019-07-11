@@ -11,4 +11,11 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 > **Features**
 > ***
 
-In this lesson we used  
+In this lesson we used the following:
+
+1) Intellij
+2) Netcat terminal
+3) Spark streaming
+
+> **Questions**
+> ***
