@@ -31,3 +31,5 @@ We have used the following features:
 
 > **Questions:**
 > ***
+
+**Spark MapReduce Algorithm**
