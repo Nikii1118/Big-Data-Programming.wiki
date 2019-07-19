@@ -105,16 +105,16 @@ Learnt about Advanced programming concepts in Apache spark using scala.
 
 30% of map-reduce- Maeerah and Eric
 
-40% of hive - Maseerah
+40% of spark dataframes- Maseerah
 
-30% of hive- Eric and Nikita
+30% of spark dataframes- Eric and Nikita
 
-40% of solar- Eric Chadwick
+40% of Twitter streaming- Eric Chadwick
 
-30% of solar- Nikita and Maseerah
+30% of Twitter streaming- Nikita and Maseerah
 
-40% of solar- Eric Chadwick and Nikita Goyal
+40% of Graph- Eric Chadwick and Nikita Goyal
 
-30% of solar- Maseerah Muradabadi
+30% of Graph- Maseerah Muradabadi
 
-Masserah and Eric send me the screenshots and write up about solar and Hive and nikita made the wiki 
+Masserah and Eric send me the screenshots and write up and nikita made the wiki 
