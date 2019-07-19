@@ -94,7 +94,8 @@ b.State importance of using graphx on the chosen dataset.
 
 > **Conclusions**
 > ***
-1) Learnt about Advanced programming concepts in Apache spark using scala.
+Learnt about Advanced programming concepts in Apache spark using scala.
+
 > **References**
 > ***
 
