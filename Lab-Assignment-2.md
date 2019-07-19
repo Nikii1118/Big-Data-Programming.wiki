@@ -101,3 +101,20 @@ Learnt about Advanced programming concepts in Apache spark using scala.
 
 > **Contributions**
 > ***
+40% of map-reduce- Nikita goyal
+
+30% of map-reduce- Maeerah and Eric
+
+40% of hive - Maseerah
+
+30% of hive- Eric and Nikita
+
+40% of solar- Eric Chadwick
+
+30% of solar- Nikita and Maseerah
+
+40% of solar- Eric Chadwick and Nikita Goyal
+
+30% of solar- Maseerah Muradabadi
+
+Masserah and Eric send me the screenshots and write up about solar and Hive and nikita made the wiki 
