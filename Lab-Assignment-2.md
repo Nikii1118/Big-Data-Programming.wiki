@@ -86,3 +86,12 @@ a.Perform Page Rank
 
 b.State importance of using graphx on the chosen dataset.
 
+> **Limitations**
+
+> ***
+
+> **Conclusions**
+> ***
+
+> **References**
+> ***
