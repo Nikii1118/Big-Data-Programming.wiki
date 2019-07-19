@@ -95,3 +95,6 @@ b.State importance of using graphx on the chosen dataset.
 
 > **References**
 > ***
+
+> **Contributions**
+> ***
