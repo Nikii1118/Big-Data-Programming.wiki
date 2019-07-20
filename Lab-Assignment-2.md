@@ -56,6 +56,9 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 
 Ref: https://snap.stanford.edu/data/egonets-Facebook.html
 
+![commonfinput](https://user-images.githubusercontent.com/47010164/61574024-0ea7f400-aa7e-11e9-8aa4-7e89cf2b063e.PNG)
+
+
 **Code:**
 
 ![FbCommon Friend](https://user-images.githubusercontent.com/47010164/61573941-a0166680-aa7c-11e9-9e3e-300041dade69.PNG)
@@ -95,6 +98,10 @@ Use one of the following datasets
 Cyber Crime Motivehttps://www.kaggle.com/sunilkumarsv/indiacybercrimestats2013Perform the following tasks
 
 a.Perform Page Rank
+
+![pageRankCode](https://user-images.githubusercontent.com/47010164/61574030-1f586a00-aa7e-11e9-889e-7089bff185c4.png)
+
+![page_rank_output](https://user-images.githubusercontent.com/47010164/61574028-19fb1f80-aa7e-11e9-9e22-4f662ab970db.png)
 
 b.State importance of using graphx on the chosen dataset.
 
