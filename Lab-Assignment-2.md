@@ -32,7 +32,7 @@ We have used the following features:
 > **Questions:**
 > ***
 
-**Spark MapReduce Algorithm**
+### Spark MapReduce Problem
 
 1)Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark. 
 
@@ -40,21 +40,11 @@ b)Use the following dataset to run your program: https://umkc.box.com/s/w3kjviky
 
 Write a report including your algorithm and result screenshots.
 
-Finding  Facebook  common  friends: Facebook  has  a  list  of  friends  (note  that  friends  are  a  bi-directional thing on Facebook. If I'm your friend, you're mine). They also have lots of disk space and  they  serve  hundreds  of  millions  of  requests every  day.  Theyhavedecided  to  pre-compute calculations  when  they  can  to  reduce  the  processing  time  of  requests.  One  common  processing request  is  the  "You  and  Joe  have  230  friends  in  common"  feature.  When  you  visit  someone's profile, you see a list of friends that you have in common. We're going to use MapReduce so that we can calculate everyone's common friends once a day and store those results. Later on,it's just a quick lookup. We've got lots of disk, it's cheap.
+### Workflow diagram
 
-Example (What is the Key/Value Pair?) Assume  the  friends  are  stored  as 
+![q1lab1photo](https://user-images.githubusercontent.com/47010164/59977922-b7a52100-959c-11e9-95d0-300c25413b8f.PNG)
 
- Person -> [List of Friends], our friends list is then:
-
-A -> B C D
-B -> A C D E
-C -> A B D 
-ED -> A B C 
-EE -> B C D
-
-When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
-
-Ref: https://snap.stanford.edu/data/egonets-Facebook.html
+**Input**
 
 ![commonfinput](https://user-images.githubusercontent.com/47010164/61574024-0ea7f400-aa7e-11e9-8aa4-7e89cf2b063e.PNG)
 
