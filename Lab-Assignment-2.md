@@ -213,49 +213,69 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 <img width="611" alt="2 3 6 Query 5 max played matches" src="https://user-images.githubusercontent.com/47010164/61581438-bf94aa00-aae3-11e9-9467-1b1c431f7120.PNG">
 
 
-**Spark RDD**
+**Spark RDD Output**
+
+**Query-1**
 
 <img width="112" alt="2 3 2 Query 1 RDD" src="https://user-images.githubusercontent.com/47010164/61581322-8c055000-aae2-11e9-87cb-d87af8ce5666.PNG">
 
+**Query-2**
 
 <img width="160" alt="2 3 3 Query 2 RDD" src="https://user-images.githubusercontent.com/47010164/61581323-8d367d00-aae2-11e9-9ffd-21095ee35dcf.PNG">
 
+**Query-3**
 
 <img width="157" alt="2 3 4 Query 3 RDD" src="https://user-images.githubusercontent.com/47010164/61581324-8f004080-aae2-11e9-9edb-9ba586c2c0a9.PNG">
 
+**Query-4**
 
 <img width="165" alt="2 3 6 Query 4 RDD" src="https://user-images.githubusercontent.com/47010164/61581327-96274e80-aae2-11e9-84f7-4dac09b4714d.PNG">
 
+**Query-5**
 
 <img width="153" alt="2 3 6 Query 5 RDD" src="https://user-images.githubusercontent.com/47010164/61581328-97f11200-aae2-11e9-80bc-5cf3b02aa873.PNG">
 
-**Spark Dataframe**
+**Spark Dataframe Output**
+
+**Query-1**
 
 <img width="174" alt="2 3 2  Query 1 Df" src="https://user-images.githubusercontent.com/47010164/61581339-de467100-aae2-11e9-80f5-d0a6de7b2eb5.PNG">
 
+**Query-2**
 
 <img width="155" alt="2 3 3 Query 2 Df" src="https://user-images.githubusercontent.com/47010164/61581340-e0103480-aae2-11e9-835c-ff774c29fbf6.PNG">
 
+**Query-3**
 
 <img width="192" alt="2 3 4 Query df" src="https://user-images.githubusercontent.com/47010164/61581344-e6061580-aae2-11e9-84e9-2120c82fea83.PNG">
 
+**Query-4**
 
 <img width="620" alt="2 3 6 Query 4 Df" src="https://user-images.githubusercontent.com/47010164/61581345-e9010600-aae2-11e9-862a-4e2896348039.PNG">
 
+**Query-5**
 
 <img width="683" alt="2 3 6 Query 5 Df" src="https://user-images.githubusercontent.com/47010164/61581346-eacac980-aae2-11e9-9b57-e42299b3d16d.PNG">
 
-**Spark SQL**
+**Spark SQL Ouput**
+
+**Query-1**
 
 <img width="153" alt="2 3 2 Query 1 SQL" src="https://user-images.githubusercontent.com/47010164/61581347-ed2d2380-aae2-11e9-81af-2957bddd8fea.PNG">
 
+**Query-2**
+
 <img width="164" alt="2 3 3 Query 2 SQL" src="https://user-images.githubusercontent.com/47010164/61581351-f3230480-aae2-11e9-8058-b24f974c76f3.PNG">
+
+**Query-3**
 
 <img width="670" alt="2 3 4 Query 3 SQL" src="https://user-images.githubusercontent.com/47010164/61581353-fae2a900-aae2-11e9-8230-0838f145b431.PNG">
 
+**Query-4**
 
 <img width="589" alt="2 3 5 Query 4 SQL" src="https://user-images.githubusercontent.com/47010164/61581354-ff0ec680-aae2-11e9-9cb1-90a023db4454.PNG">
 
+**Query-5**
 
 <img width="670" alt="2 3 6 Query 5 SQL" src="https://user-images.githubusercontent.com/47010164/61581355-0209b700-aae3-11e9-8251-60d2f2ff4d7d.PNG">
 
@@ -267,6 +287,8 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 ![twitterWordCount](https://user-images.githubusercontent.com/47010164/61581119-bb668d80-aadf-11e9-8c7d-c08446966084.png)
 
 **Output:**
+
+![twitterWordCountOutput](https://user-images.githubusercontent.com/47010164/61584429-1c588a80-ab0d-11e9-8c6b-9992c1c660c1.png)
 
 
 4.Spark GraphxTask (Optional)
