@@ -36,7 +36,7 @@ We have used the following features:
 
 1)Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark. 
 
-b)Use the following dataset to run your program: https://umkc.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50c)
+2)Use the following dataset to run your program: https://umkc.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50c)
 
 Write a report including your algorithm and result screenshots.
 
@@ -87,9 +87,9 @@ Use one of the following datasets
 2) Word Game Datasethttps://www.kaggle.com/anneloes/wordgame
 3) Cyber Crime Motivehttps://www.kaggle.com/sunilkumarsv/indiacybercrimestats2013
 
-Dataset used:
+### Dataset used:
 
-### Word game
+Word game
 
 Perform the following tasks
 
