@@ -89,7 +89,11 @@ Use one of the following datasets
 
 a.Perform Page Rank
 
+**Code:**
+
 ![pageRankCode](https://user-images.githubusercontent.com/47010164/61574030-1f586a00-aa7e-11e9-889e-7089bff185c4.png)
+
+**Output**
 
 ![page_rank_output](https://user-images.githubusercontent.com/47010164/61574028-19fb1f80-aa7e-11e9-9e22-4f662ab970db.png)
 
