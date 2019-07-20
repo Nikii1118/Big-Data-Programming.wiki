@@ -188,7 +188,11 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
+**Spark RDD AND dataframe creation**
+
 <img width="680" alt="2 3 1 Rdd and dataframe creation" src="https://user-images.githubusercontent.com/47010164/61581433-befc1380-aae3-11e9-967b-d5f4528e2503.PNG">
+
+
 <img width="685" alt="2 3 2 Query 1 Highest no of goals code" src="https://user-images.githubusercontent.com/47010164/61581434-befc1380-aae3-11e9-9854-35caa0a473ed.PNG">
 <img width="687" alt="2 3 3 Query 2 winning country" src="https://user-images.githubusercontent.com/47010164/61581435-befc1380-aae3-11e9-8a50-104b80392f4a.PNG">
 <img width="640" alt="2 3 4 Query 3 Years ending in zero" src="https://user-images.githubusercontent.com/47010164/61581436-befc1380-aae3-11e9-96a3-083fd244eeea.PNG">
