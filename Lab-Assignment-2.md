@@ -315,7 +315,19 @@ a.Perform Page Rank
 
 ![page_rank_output](https://user-images.githubusercontent.com/47010164/61574028-19fb1f80-aa7e-11e9-9e22-4f662ab970db.png)
 
-b.State importance of using graphx on the chosen dataset.
+**b. State importance of using graphx on the chosen dataset.**
+
+We have choosen the word game dataset in which there is word2 which is generated from word1 and the relationship between them is the author. Using graphx, we generated vertices and edges:
+
+Vertices: word1,word2
+
+edeges: word1,word2,author
+
+We created a bidirectional graph
+
+**Importance:**
+
+
 
 > **Limitations**
 
