@@ -89,72 +89,104 @@ https://www.kaggle.com/google/google-landmarks-dataset
 
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 
-**Code**
+**Query-1**
 
-<img width="607" alt="Query 4-code" src="https://user-images.githubusercontent.com/47010164/61581395-73e20080-aae3-11e9-80ae-814c834edc5e.PNG">
-<img width="608" alt="Query 5-code" src="https://user-images.githubusercontent.com/47010164/61581396-73e20080-aae3-11e9-9f65-5f249f81a0d4.PNG">
-<img width="615" alt="Query 6-Code" src="https://user-images.githubusercontent.com/47010164/61581397-73e20080-aae3-11e9-95a9-0bbceb96caa0.PNG">
-<img width="410" alt="Query 7-Code" src="https://user-images.githubusercontent.com/47010164/61581398-747a9700-aae3-11e9-9220-19c9f95b5460.PNG">
-<img width="441" alt="Query 8-code" src="https://user-images.githubusercontent.com/47010164/61581399-747a9700-aae3-11e9-8dbe-9a1610ddaef9.PNG">
-<img width="355" alt="Query 9-code" src="https://user-images.githubusercontent.com/47010164/61581400-747a9700-aae3-11e9-95a6-d9d61fac31a8.PNG">
-<img width="627" alt="Query 10-code" src="https://user-images.githubusercontent.com/47010164/61581401-747a9700-aae3-11e9-9d67-a505b3110e47.PNG">
 <img width="603" alt="Query 1-code" src="https://user-images.githubusercontent.com/47010164/61581402-747a9700-aae3-11e9-90f3-4eb766cd76db.PNG">
-<img width="402" alt="Query 2-code" src="https://user-images.githubusercontent.com/47010164/61581403-75132d80-aae3-11e9-89a7-877a25570997.PNG">
-<img width="663" alt="Query 3-code" src="https://user-images.githubusercontent.com/47010164/61581404-75132d80-aae3-11e9-8a2a-5b0d3a2c6c28.PNG">
-
+ 
+**Output:**
 
 <img width="342" alt="Query 1- half time performance of home goals and away goals (comp avg)" src="https://user-images.githubusercontent.com/47010164/61581246-9a06a100-aae1-11e9-9960-9825b432b87d.PNG">
 
+**Query-2**
 
 
+
+<img width="402" alt="Query 2-code" src="https://user-images.githubusercontent.com/47010164/61581403-75132d80-aae3-11e9-89a7-877a25570997.PNG">
+
+**Output:**
 
 <img width="237" alt="Query 2-show only those countries that won with a condition" src="https://user-images.githubusercontent.com/47010164/61581247-9bd06480-aae1-11e9-8c59-fc1dd2ed1074.PNG">
 
+**Query-3**
 
+
+
+<img width="663" alt="Query 3-code" src="https://user-images.githubusercontent.com/47010164/61581404-75132d80-aae3-11e9-8a2a-5b0d3a2c6c28.PNG">
+
+**Output:**
 
 <img width="245" alt="Query 3- when home country won display their goals scored" src="https://user-images.githubusercontent.com/47010164/61581248-9e32be80-aae1-11e9-97c8-b9ed1065b5e8.PNG">
 
 
+**Query-4**
 
+
+<img width="607" alt="Query 4-code" src="https://user-images.githubusercontent.com/47010164/61581395-73e20080-aae3-11e9-80ae-814c834edc5e.PNG">
+
+**Output:**
 
 <img width="131" alt="Query 4- winner count in desc order" src="https://user-images.githubusercontent.com/47010164/61581251-a0951880-aae1-11e9-8772-ddcd2ee6e099.PNG">
 
+**Query-5**
 
 
+<img width="608" alt="Query 5-code" src="https://user-images.githubusercontent.com/47010164/61581396-73e20080-aae3-11e9-9f65-5f249f81a0d4.PNG">
+
+**Output:**
 
 <img width="370" alt="Query 5 1 - joining schema of df and df1" src="https://user-images.githubusercontent.com/47010164/61581254-a5f26300-aae1-11e9-9376-32154f2145f0.PNG">
 
 
 
+
+
 <img width="613" alt="Query 5 2 - joining on MatchID from df and df1" src="https://user-images.githubusercontent.com/47010164/61581258-aab71700-aae1-11e9-9eef-1edf4f359fa9.PNG">
 
+**Query-6**
 
 
+<img width="615" alt="Query 6-Code" src="https://user-images.githubusercontent.com/47010164/61581397-73e20080-aae3-11e9-95a9-0bbceb96caa0.PNG">
+
+**Output:**
 
 <img width="281" alt="Query 6-team initials and coach name only for distinct events" src="https://user-images.githubusercontent.com/47010164/61581260-aee33480-aae1-11e9-8a04-d6d97446d13d.PNG">
 
+**Query-7**
 
+
+<img width="410" alt="Query 7-Code" src="https://user-images.githubusercontent.com/47010164/61581398-747a9700-aae3-11e9-9220-19c9f95b5460.PNG">
+
+**Output:**
 
 <img width="207" alt="Query 7- Total attendance of world cup by year" src="https://user-images.githubusercontent.com/47010164/61581262-b1458e80-aae1-11e9-8d3a-5b5502a8420a.PNG">
 
+**Query-8**
 
+<img width="441" alt="Query 8-code" src="https://user-images.githubusercontent.com/47010164/61581399-747a9700-aae3-11e9-8dbe-9a1610ddaef9.PNG">
+
+
+**Output:**
 
 <img width="192" alt="Query 8- count the cities in dec order that hosted the matches" src="https://user-images.githubusercontent.com/47010164/61581264-b3a7e880-aae1-11e9-8477-d7e62f53b875.PNG">
 
+**Query-9**
 
+<img width="355" alt="Query 9-code" src="https://user-images.githubusercontent.com/47010164/61581400-747a9700-aae3-11e9-95a6-d9d61fac31a8.PNG">
 
+**Output:**
 
 <img width="881" alt="Query 9-Display final matches" src="https://user-images.githubusercontent.com/47010164/61581265-b73b6f80-aae1-11e9-8ff6-6e9bfeeec161.PNG">
 
+**Query-10**
 
+<img width="627" alt="Query 10-code" src="https://user-images.githubusercontent.com/47010164/61581401-747a9700-aae3-11e9-9d67-a505b3110e47.PNG">
+
+**Output:**
 
 <img width="140" alt="Query 10- avg matches played by germany" src="https://user-images.githubusercontent.com/47010164/61581269-b99dc980-aae1-11e9-86c6-060529da8431.PNG">
 
 
-
-
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
-
 
 <img width="680" alt="2 3 1 Rdd and dataframe creation" src="https://user-images.githubusercontent.com/47010164/61581433-befc1380-aae3-11e9-967b-d5f4528e2503.PNG">
 <img width="685" alt="2 3 2 Query 1 Highest no of goals code" src="https://user-images.githubusercontent.com/47010164/61581434-befc1380-aae3-11e9-9854-35caa0a473ed.PNG">
