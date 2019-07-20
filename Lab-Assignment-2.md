@@ -323,7 +323,7 @@ Vertices: word1,word2
 
 edeges: word1,word2,author
 
-We created a bidirectional graph
+We created a bidirectional graph.
 
 **Importance:**
 
