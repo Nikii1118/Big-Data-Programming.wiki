@@ -74,6 +74,9 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 3.Spark StreamingTaskPerform Word-Count on Twitter Streaming Data using Spark. 
 https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/https://github.com/stefanobaghino/spark-twitter-stream-example
 
+
+
+
 4.Spark GraphxTask (Optional)
 
 Use one of the following datasets
