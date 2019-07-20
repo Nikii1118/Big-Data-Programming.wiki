@@ -155,6 +155,15 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
+
+<img width="680" alt="2 3 1 Rdd and dataframe creation" src="https://user-images.githubusercontent.com/47010164/61581433-befc1380-aae3-11e9-967b-d5f4528e2503.PNG">
+<img width="685" alt="2 3 2 Query 1 Highest no of goals code" src="https://user-images.githubusercontent.com/47010164/61581434-befc1380-aae3-11e9-9854-35caa0a473ed.PNG">
+<img width="687" alt="2 3 3 Query 2 winning country" src="https://user-images.githubusercontent.com/47010164/61581435-befc1380-aae3-11e9-8a50-104b80392f4a.PNG">
+<img width="640" alt="2 3 4 Query 3 Years ending in zero" src="https://user-images.githubusercontent.com/47010164/61581436-befc1380-aae3-11e9-96a3-083fd244eeea.PNG">
+<img width="638" alt="2 3 5 Query 4 2014 stats" src="https://user-images.githubusercontent.com/47010164/61581437-bf94aa00-aae3-11e9-9900-d7d4c33a95ec.PNG">
+<img width="611" alt="2 3 6 Query 5 max played matches" src="https://user-images.githubusercontent.com/47010164/61581438-bf94aa00-aae3-11e9-9467-1b1c431f7120.PNG">
+
+
 **Spark RDD**
 
 <img width="112" alt="2 3 2 Query 1 RDD" src="https://user-images.githubusercontent.com/47010164/61581322-8c055000-aae2-11e9-87cb-d87af8ce5666.PNG">
