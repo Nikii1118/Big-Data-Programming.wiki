@@ -145,6 +145,23 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
+**Spark RDD**
+
+<img width="112" alt="2 3 2 Query 1 RDD" src="https://user-images.githubusercontent.com/47010164/61581322-8c055000-aae2-11e9-87cb-d87af8ce5666.PNG">
+
+
+<img width="160" alt="2 3 3 Query 2 RDD" src="https://user-images.githubusercontent.com/47010164/61581323-8d367d00-aae2-11e9-9ffd-21095ee35dcf.PNG">
+
+
+<img width="157" alt="2 3 4 Query 3 RDD" src="https://user-images.githubusercontent.com/47010164/61581324-8f004080-aae2-11e9-9edb-9ba586c2c0a9.PNG">
+
+
+<img width="165" alt="2 3 6 Query 4 RDD" src="https://user-images.githubusercontent.com/47010164/61581327-96274e80-aae2-11e9-84f7-4dac09b4714d.PNG">
+
+
+<img width="153" alt="2 3 6 Query 5 RDD" src="https://user-images.githubusercontent.com/47010164/61581328-97f11200-aae2-11e9-80bc-5cf3b02aa873.PNG">
+
+
 3.Spark Streaming Task Perform Word-Count on Twitter Streaming Data using Spark. 
 
 **Code**
