@@ -56,6 +56,15 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 
 Ref: https://snap.stanford.edu/data/egonets-Facebook.html
 
+**Code:**
+
+![FbCommon Friend](https://user-images.githubusercontent.com/47010164/61573941-a0166680-aa7c-11e9-9e3e-300041dade69.PNG)
+
+**Output**
+
+![CommonOutput](https://user-images.githubusercontent.com/47010164/61573946-b15f7300-aa7c-11e9-929f-099f1422d798.PNG)
+
+
 2.Spark Data Frames Datasets:
 
 1.FIFA World Cup:
