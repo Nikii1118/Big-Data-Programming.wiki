@@ -192,11 +192,24 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 <img width="680" alt="2 3 1 Rdd and dataframe creation" src="https://user-images.githubusercontent.com/47010164/61581433-befc1380-aae3-11e9-967b-d5f4528e2503.PNG">
 
+**Query-1: Highest Number of goals code**
 
 <img width="685" alt="2 3 2 Query 1 Highest no of goals code" src="https://user-images.githubusercontent.com/47010164/61581434-befc1380-aae3-11e9-9854-35caa0a473ed.PNG">
+
+**Query-2: Winning Country**
+
 <img width="687" alt="2 3 3 Query 2 winning country" src="https://user-images.githubusercontent.com/47010164/61581435-befc1380-aae3-11e9-8a50-104b80392f4a.PNG">
+
+**Query-3 Years ending in zero**
+
 <img width="640" alt="2 3 4 Query 3 Years ending in zero" src="https://user-images.githubusercontent.com/47010164/61581436-befc1380-aae3-11e9-96a3-083fd244eeea.PNG">
+
+**Query-4 2014 statistics**
+
 <img width="638" alt="2 3 5 Query 4 2014 stats" src="https://user-images.githubusercontent.com/47010164/61581437-bf94aa00-aae3-11e9-9900-d7d4c33a95ec.PNG">
+
+**Query-5 Max played matches**
+
 <img width="611" alt="2 3 6 Query 5 max played matches" src="https://user-images.githubusercontent.com/47010164/61581438-bf94aa00-aae3-11e9-9467-1b1c431f7120.PNG">
 
 
@@ -216,7 +229,7 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 <img width="153" alt="2 3 6 Query 5 RDD" src="https://user-images.githubusercontent.com/47010164/61581328-97f11200-aae2-11e9-80bc-5cf3b02aa873.PNG">
 
-Spark Dataframe
+**Spark Dataframe**
 
 <img width="174" alt="2 3 2  Query 1 Df" src="https://user-images.githubusercontent.com/47010164/61581339-de467100-aae2-11e9-80f5-d0a6de7b2eb5.PNG">
 
@@ -232,7 +245,8 @@ Spark Dataframe
 
 <img width="683" alt="2 3 6 Query 5 Df" src="https://user-images.githubusercontent.com/47010164/61581346-eacac980-aae2-11e9-9b57-e42299b3d16d.PNG">
 
-Spark SQL
+**Spark SQL**
+
 <img width="153" alt="2 3 2 Query 1 SQL" src="https://user-images.githubusercontent.com/47010164/61581347-ed2d2380-aae2-11e9-81af-2957bddd8fea.PNG">
 
 <img width="164" alt="2 3 3 Query 2 SQL" src="https://user-images.githubusercontent.com/47010164/61581351-f3230480-aae2-11e9-8058-b24f974c76f3.PNG">
