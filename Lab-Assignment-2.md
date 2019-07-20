@@ -69,6 +69,7 @@ https://www.kaggle.com/google/google-landmarks-dataset
 
 a.Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
 
+
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
