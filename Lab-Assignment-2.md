@@ -84,6 +84,48 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 **Code**
 
+<img width="342" alt="Query 1- half time performance of home goals and away goals (comp avg)" src="https://user-images.githubusercontent.com/47010164/61581246-9a06a100-aae1-11e9-9960-9825b432b87d.PNG">
+
+
+
+<img width="237" alt="Query 2-show only those countries that won with a condition" src="https://user-images.githubusercontent.com/47010164/61581247-9bd06480-aae1-11e9-8c59-fc1dd2ed1074.PNG">
+
+
+
+<img width="245" alt="Query 3- when home country won display their goals scored" src="https://user-images.githubusercontent.com/47010164/61581248-9e32be80-aae1-11e9-97c8-b9ed1065b5e8.PNG">
+
+
+
+<img width="131" alt="Query 4- winner count in desc order" src="https://user-images.githubusercontent.com/47010164/61581251-a0951880-aae1-11e9-8772-ddcd2ee6e099.PNG">
+
+
+
+<img width="370" alt="Query 5 1 - joining schema of df and df1" src="https://user-images.githubusercontent.com/47010164/61581254-a5f26300-aae1-11e9-9376-32154f2145f0.PNG">
+
+
+
+<img width="613" alt="Query 5 2 - joining on MatchID from df and df1" src="https://user-images.githubusercontent.com/47010164/61581258-aab71700-aae1-11e9-9eef-1edf4f359fa9.PNG">
+
+
+<img width="281" alt="Query 6-team initials and coach name only for distinct events" src="https://user-images.githubusercontent.com/47010164/61581260-aee33480-aae1-11e9-8a04-d6d97446d13d.PNG">
+
+
+
+<img width="207" alt="Query 7- Total attendance of world cup by year" src="https://user-images.githubusercontent.com/47010164/61581262-b1458e80-aae1-11e9-8d3a-5b5502a8420a.PNG">
+
+
+
+<img width="192" alt="Query 8- count the cities in dec order that hosted the matches" src="https://user-images.githubusercontent.com/47010164/61581264-b3a7e880-aae1-11e9-8477-d7e62f53b875.PNG">
+
+
+
+<img width="881" alt="Query 9-Display final matches" src="https://user-images.githubusercontent.com/47010164/61581265-b73b6f80-aae1-11e9-8ff6-6e9bfeeec161.PNG">
+
+
+
+<img width="140" alt="Query 10- avg matches played by germany" src="https://user-images.githubusercontent.com/47010164/61581269-b99dc980-aae1-11e9-86c6-060529da8431.PNG">
+
+
 
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
