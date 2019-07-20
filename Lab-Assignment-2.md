@@ -91,6 +91,16 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 **Code**
 
+<img width="607" alt="Query 4-code" src="https://user-images.githubusercontent.com/47010164/61581395-73e20080-aae3-11e9-80ae-814c834edc5e.PNG">
+<img width="608" alt="Query 5-code" src="https://user-images.githubusercontent.com/47010164/61581396-73e20080-aae3-11e9-9f65-5f249f81a0d4.PNG">
+<img width="615" alt="Query 6-Code" src="https://user-images.githubusercontent.com/47010164/61581397-73e20080-aae3-11e9-95a9-0bbceb96caa0.PNG">
+<img width="410" alt="Query 7-Code" src="https://user-images.githubusercontent.com/47010164/61581398-747a9700-aae3-11e9-9220-19c9f95b5460.PNG">
+<img width="441" alt="Query 8-code" src="https://user-images.githubusercontent.com/47010164/61581399-747a9700-aae3-11e9-8dbe-9a1610ddaef9.PNG">
+<img width="355" alt="Query 9-code" src="https://user-images.githubusercontent.com/47010164/61581400-747a9700-aae3-11e9-95a6-d9d61fac31a8.PNG">
+<img width="627" alt="Query 10-code" src="https://user-images.githubusercontent.com/47010164/61581401-747a9700-aae3-11e9-9d67-a505b3110e47.PNG">
+<img width="603" alt="Query 1-code" src="https://user-images.githubusercontent.com/47010164/61581402-747a9700-aae3-11e9-90f3-4eb766cd76db.PNG">
+<img width="402" alt="Query 2-code" src="https://user-images.githubusercontent.com/47010164/61581403-75132d80-aae3-11e9-89a7-877a25570997.PNG">
+<img width="663" alt="Query 3-code" src="https://user-images.githubusercontent.com/47010164/61581404-75132d80-aae3-11e9-8a2a-5b0d3a2c6c28.PNG">
 
 
 <img width="342" alt="Query 1- half time performance of home goals and away goals (comp avg)" src="https://user-images.githubusercontent.com/47010164/61581246-9a06a100-aae1-11e9-9960-9825b432b87d.PNG">
