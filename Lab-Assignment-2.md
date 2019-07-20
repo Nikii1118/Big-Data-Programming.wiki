@@ -71,13 +71,20 @@ https://www.kaggle.com/google/google-landmarks-dataset
 
 **Code:**
 
+
+
 <img width="494" alt="Defining StructType of df" src="https://user-images.githubusercontent.com/47010164/61581216-16e54b00-aae1-11e9-8cb7-32b94bf2d9ff.PNG">
+
 
 
 <img width="268" alt="Prining schema of df1 and df2" src="https://user-images.githubusercontent.com/47010164/61581217-18167800-aae1-11e9-82e3-e3692260860c.PNG">
 
 
+
+
 <img width="291" alt="Priting schema of df" src="https://user-images.githubusercontent.com/47010164/61581219-1a78d200-aae1-11e9-9f1c-68ccf48d6500.PNG">
+
+
 
 
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
