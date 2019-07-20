@@ -83,9 +83,15 @@ https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-wei
 
 Use one of the following datasets
 
-Nashville-meetup Datasethttps://www.kaggle.com/stkbailey/nashville-meetup
-Word Game Datasethttps://www.kaggle.com/anneloes/wordgame
-Cyber Crime Motivehttps://www.kaggle.com/sunilkumarsv/indiacybercrimestats2013Perform the following tasks
+1) Nashville-meetup Datasethttps://www.kaggle.com/stkbailey/nashville-meetup
+2) Word Game Datasethttps://www.kaggle.com/anneloes/wordgame
+3) Cyber Crime Motivehttps://www.kaggle.com/sunilkumarsv/indiacybercrimestats2013
+
+Dataset used:
+
+### Word game
+
+Perform the following tasks
 
 a.Perform Page Rank
 
