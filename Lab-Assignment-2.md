@@ -91,7 +91,10 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 **Code**
 
+
+
 <img width="342" alt="Query 1- half time performance of home goals and away goals (comp avg)" src="https://user-images.githubusercontent.com/47010164/61581246-9a06a100-aae1-11e9-9960-9825b432b87d.PNG">
+
 
 
 
@@ -103,7 +106,9 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 
 
+
 <img width="131" alt="Query 4- winner count in desc order" src="https://user-images.githubusercontent.com/47010164/61581251-a0951880-aae1-11e9-8772-ddcd2ee6e099.PNG">
+
 
 
 
@@ -112,6 +117,8 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 
 <img width="613" alt="Query 5 2 - joining on MatchID from df and df1" src="https://user-images.githubusercontent.com/47010164/61581258-aab71700-aae1-11e9-9eef-1edf4f359fa9.PNG">
+
+
 
 
 <img width="281" alt="Query 6-team initials and coach name only for distinct events" src="https://user-images.githubusercontent.com/47010164/61581260-aee33480-aae1-11e9-8a04-d6d97446d13d.PNG">
@@ -123,6 +130,7 @@ b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recog
 
 
 <img width="192" alt="Query 8- count the cities in dec order that hosted the matches" src="https://user-images.githubusercontent.com/47010164/61581264-b3a7e880-aae1-11e9-8477-d7e62f53b875.PNG">
+
 
 
 
