@@ -266,6 +266,7 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 ![twitterWordCount](https://user-images.githubusercontent.com/47010164/61581119-bb668d80-aadf-11e9-8c7d-c08446966084.png)
 
+**Output:**
 
 
 4.Spark GraphxTask (Optional)
