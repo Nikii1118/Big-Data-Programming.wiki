@@ -161,6 +161,35 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 <img width="153" alt="2 3 6 Query 5 RDD" src="https://user-images.githubusercontent.com/47010164/61581328-97f11200-aae2-11e9-80bc-5cf3b02aa873.PNG">
 
+Spark Dataframe
+
+<img width="174" alt="2 3 2  Query 1 Df" src="https://user-images.githubusercontent.com/47010164/61581339-de467100-aae2-11e9-80f5-d0a6de7b2eb5.PNG">
+
+
+<img width="155" alt="2 3 3 Query 2 Df" src="https://user-images.githubusercontent.com/47010164/61581340-e0103480-aae2-11e9-835c-ff774c29fbf6.PNG">
+
+
+<img width="192" alt="2 3 4 Query df" src="https://user-images.githubusercontent.com/47010164/61581344-e6061580-aae2-11e9-84e9-2120c82fea83.PNG">
+
+
+<img width="620" alt="2 3 6 Query 4 Df" src="https://user-images.githubusercontent.com/47010164/61581345-e9010600-aae2-11e9-862a-4e2896348039.PNG">
+
+
+<img width="683" alt="2 3 6 Query 5 Df" src="https://user-images.githubusercontent.com/47010164/61581346-eacac980-aae2-11e9-9b57-e42299b3d16d.PNG">
+
+Spark SQL
+<img width="153" alt="2 3 2 Query 1 SQL" src="https://user-images.githubusercontent.com/47010164/61581347-ed2d2380-aae2-11e9-81af-2957bddd8fea.PNG">
+
+<img width="164" alt="2 3 3 Query 2 SQL" src="https://user-images.githubusercontent.com/47010164/61581351-f3230480-aae2-11e9-8058-b24f974c76f3.PNG">
+
+<img width="670" alt="2 3 4 Query 3 SQL" src="https://user-images.githubusercontent.com/47010164/61581353-fae2a900-aae2-11e9-8230-0838f145b431.PNG">
+
+
+<img width="589" alt="2 3 5 Query 4 SQL" src="https://user-images.githubusercontent.com/47010164/61581354-ff0ec680-aae2-11e9-9cb1-90a023db4454.PNG">
+
+
+<img width="670" alt="2 3 6 Query 5 SQL" src="https://user-images.githubusercontent.com/47010164/61581355-0209b700-aae3-11e9-8251-60d2f2ff4d7d.PNG">
+
 
 3.Spark Streaming Task Perform Word-Count on Twitter Streaming Data using Spark. 
 
