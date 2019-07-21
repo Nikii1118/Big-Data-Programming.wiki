@@ -276,6 +276,10 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 <img width="670" alt="2 3 6 Query 5 SQL" src="https://user-images.githubusercontent.com/47010164/61581355-0209b700-aae3-11e9-8251-60d2f2ff4d7d.PNG">
 
+### RDD Vs Dataframe
+
+![Table of comparison](https://user-images.githubusercontent.com/47010164/61586779-8be86d00-ab41-11e9-842a-8ea39eb3a832.PNG)
+
 
 3.Spark Streaming Task Perform Word-Count on Twitter Streaming Data using Spark. 
 
