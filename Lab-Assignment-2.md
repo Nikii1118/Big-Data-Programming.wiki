@@ -58,7 +58,7 @@ Write a report including your algorithm and result screenshots.
 ![CommonOutput](https://user-images.githubusercontent.com/47010164/61573946-b15f7300-aa7c-11e9-929f-099f1422d798.PNG)
 
 
-2.Spark Data Frames Datasets:
+**2. Spark Data Frames Datasets:**
 
 FIFA World Cup:
 
@@ -84,7 +84,7 @@ https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter
 
 
 
-b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
+**Perform   10   intuitive   questions   in   Dataset   **
 
 **Query-1**
 
