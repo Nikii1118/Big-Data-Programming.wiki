@@ -302,7 +302,7 @@ Use one of the following datasets
 
 Perform the following tasks
 
-a.Perform Page Rank
+**a. Perform Page Rank**
 
 **Code:**
 
