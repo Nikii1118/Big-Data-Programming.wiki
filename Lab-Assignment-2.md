@@ -64,7 +64,7 @@ FIFA World Cup:
 
 https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter 
 
-**a.Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
+** Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
 
 **Code:**
 
@@ -298,7 +298,7 @@ Use one of the following datasets
 
 ### Dataset used:
 
-Word game
+**Word game**
 
 Perform the following tasks
 
@@ -332,7 +332,11 @@ We can do any kind of analytics using the graph like guessing the second word fr
 
 > ***
 
-1) 
+1) Using scala language, I struggled a lot while creating a code for facebook common friend. Everything on the internet was available in python.
+
+2) Figuring out what should be the edges and the vertices for the graph we struggled a lot.
+
+
 
 > **Conclusions**
 > ***
