@@ -64,7 +64,9 @@ Write a report including your algorithm and result screenshots.
 
 https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter 
 
-** Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
+**Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
+
+**We have used a FIFA World cup dataset to analyze the data.**
 
 **Code:**
 
@@ -84,7 +86,7 @@ https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter
 
 
 
-**Perform   10   intuitive   questions   in   Dataset   **
+**Perform   10   intuitive   questions   in   Dataset  **
 
 **Query-1**
 
@@ -183,7 +185,9 @@ https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter
 <img width="140" alt="Query 10- avg matches played by germany" src="https://user-images.githubusercontent.com/47010164/61581269-b99dc980-aae1-11e9-86c6-060529da8431.PNG">
 
 
-c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
+**c. Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
+
+**We have shown the queries implementation in RDD,spark dataframe and SQL also.**
 
 **Spark RDD AND dataframe creation**
 
@@ -283,6 +287,16 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 3.Spark Streaming Task Perform Word-Count on Twitter Streaming Data using Spark. 
 
+### Configs
+
+* The program requires you to have a text file with oauth credentials for twitter. 
+
+* The format should be <consumerKey,consumerSecret,accessToken,accessTokenSecret> with the "<" and ">" removed and your actual values in place of what's there. 
+ 
+* They must be separated by commas only, that is essential.  Change the initialization of oauthConfigPath to point to your file.
+
+* You can get the keys by registering for a twitter developer account and then registering an app
+
 **Code**
 
 ![twitterWordCount](https://user-images.githubusercontent.com/47010164/61581119-bb668d80-aadf-11e9-8c7d-c08446966084.png)
@@ -339,6 +353,8 @@ We can do any kind of analytics using the graph like guessing the second word fr
 1) Using scala language, I struggled a lot while creating a code for facebook common friend. Everything on the internet was available in python.
 
 2) Figuring out what should be the edges and the vertices for the graph we struggled a lot.
+
+3) Running all the 15 queries in one program was not possible as too many outputs executing in the terminal ,we are not able to track the older ones.
 
 
 
