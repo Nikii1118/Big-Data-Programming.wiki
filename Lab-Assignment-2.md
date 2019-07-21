@@ -60,12 +60,9 @@ Write a report including your algorithm and result screenshots.
 
 2.Spark Data Frames Datasets:
 
-1.FIFA World Cup:
+FIFA World Cup:
 
 https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv2.Kickstarter 
-Projects https://www.kaggle.com/kemical/kickstarter-projects3.Google-Landmarks 
-Dataset 
-https://www.kaggle.com/google/google-landmarks-dataset
 
 **a.Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
 
@@ -345,6 +342,8 @@ Learnt about Advanced programming concepts in Apache spark using scala.
 > ***
 
 1) https://www.edureka.co/community/12000/what-the-difference-between-rdd-and-dataframes-apache-spark.
+
+2) https://www.infoq.com/articles/apache-spark-graphx/
 
 
 > **Contributions**
