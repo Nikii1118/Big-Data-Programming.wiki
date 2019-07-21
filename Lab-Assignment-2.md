@@ -2,7 +2,7 @@
 > ***
 **LAB ID-8**
 
-1. Maseerah Muradabadi Class ID-26
+1. Maseerah Muradabadi Class ID-20
 
 2. Nikita Goyal Class ID-9
 
