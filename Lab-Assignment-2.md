@@ -10,7 +10,7 @@
 
 > **Introduction**
 > ***
-This assignment introduced us to programming in Apache spark, Spark SQL Data frames, spark streaming ,Spark using in Graphs.This assignment gives us the overall overview of the entire Apache spark.
+This assignment introduced us to programming in Apache spark, Spark SQL Data frames, spark streaming ,Spark using in Graphs.This assignment gives us the overall overview of the Apache spark.
 
 > **Objective**
 
