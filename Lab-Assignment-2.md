@@ -321,13 +321,15 @@ We have choosen the word game dataset in which there is word2 which is generated
 
 Vertices: word1,word2
 
-edeges: word1,word2,author
+edges: word1,word2,author
 
 We created a bidirectional graph.
 
 **Importance:**
 
-
+GraphX provides the users with subgraph,Bfs,filters to perform various kind of operations. We used PageRank algorithm for the given dataset which gives relative importance of a page inside the graph dataset.
+Graphx provides flexibility and in-built algorithms that functions fast on this dataset.
+We can do any kind of analytics using the graph like guessing the second word from the first word by traversing the path.
 
 > **Limitations**
 
